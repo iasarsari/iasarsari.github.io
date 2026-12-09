@@ -1,245 +1,510 @@
+Here is a clean, modern HTML template for a homepage. It's a responsive landing page example you can copy and modify.
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simple check – HTML demo</title>
+  <title>Nova — modern template homepage</title>
+  <!-- Google Fonts for clean typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for simple icons (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
+    /* --- CSS reset & base --- */
     * {
+      margin: 0;
+      padding: 0;
       box-sizing: border-box;
     }
+
     body {
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      background: #f9fafb;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      margin: 0;
-      padding: 1rem;
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fafc;
+      color: #1e293b;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
     }
-    .card {
-      background: white;
-      max-width: 450px;
-      width: 100%;
-      padding: 2rem 1.8rem;
-      border-radius: 1.5rem;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
-      border: 1px solid #e9eef2;
-    }
-    h2 {
-      font-size: 1.6rem;
-      font-weight: 600;
-      margin-top: 0;
-      margin-bottom: 0.5rem;
-      color: #1a2a3a;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    h2 span {
-      background: #eef6ff;
-      color: #0066cc;
-      font-size: 0.9rem;
-      padding: 0.2rem 0.8rem;
-      border-radius: 20px;
-      font-weight: 400;
-      letter-spacing: 0.3px;
-    }
-    p.sub {
-      color: #5a6e7e;
-      margin-top: 0.2rem;
-      margin-bottom: 2rem;
-      font-size: 0.95rem;
-      border-left: 3px solid #a0c8ff;
-      padding-left: 0.8rem;
-      background: #f3f9ff;
-      border-radius: 0 8px 8px 0;
-      padding: 0.6rem 1rem;
-    }
-    .check-group {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      margin-bottom: 2rem;
-    }
-    .check-item {
-      display: flex;
-      align-items: center;
-      gap: 0.8rem;
-      background: #fafcff;
-      padding: 0.8rem 1rem;
-      border-radius: 14px;
-      border: 1px solid #e2eaf2;
-      transition: background 0.15s;
-    }
-    .check-item:hover {
-      background: #f2f8ff;
-      border-color: #b8d4f0;
-    }
-    .check-item input[type="checkbox"] {
-      width: 1.25rem;
-      height: 1.25rem;
-      accent-color: #0066cc;
-      cursor: pointer;
-      margin: 0;
-      flex-shrink: 0;
-    }
-    .check-item label {
-      font-size: 1rem;
-      color: #1e3346;
-      font-weight: 500;
-      cursor: pointer;
-      flex: 1;
-      user-select: none;
-    }
-    .check-item label small {
+
+    img {
+      max-width: 100%;
       display: block;
-      font-weight: 400;
-      font-size: 0.8rem;
-      color: #66809a;
-      margin-top: 0.15rem;
     }
-    .btn-check {
-      background: #0066cc;
-      border: none;
-      color: white;
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* --- container --- */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* --- buttons --- */
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 40px;
       font-weight: 600;
       font-size: 1rem;
-      padding: 0.9rem 1.8rem;
-      border-radius: 40px;
-      width: 100%;
+      transition: all 0.2s ease;
       cursor: pointer;
-      box-shadow: 0 6px 16px rgba(0, 102, 204, 0.25);
-      transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      letter-spacing: 0.3px;
+      border: none;
+      background: transparent;
     }
-    .btn-check:hover {
-      background: #0052a3;
-      box-shadow: 0 8px 20px rgba(0, 102, 204, 0.3);
+
+    .btn-primary {
+      background: #2563eb;
+      color: #ffffff;
+      box-shadow: 0 8px 18px -6px rgba(37, 99, 235, 0.4);
     }
-    .btn-check:active {
-      transform: scale(0.98);
-      box-shadow: 0 3px 8px rgba(0, 102, 204, 0.3);
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 22px -8px rgba(37, 99, 235, 0.5);
     }
-    .status {
-      margin-top: 1.5rem;
-      background: #f0f5fa;
-      border-radius: 30px;
-      padding: 0.7rem 1.2rem;
-      font-size: 0.95rem;
-      color: #1f3b58;
+
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #cbd5e1;
+      color: #1e293b;
+    }
+
+    .btn-outline:hover {
+      border-color: #2563eb;
+      background: rgba(37, 99, 235, 0.04);
+    }
+
+    /* --- header / nav --- */
+    .navbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border: 1px dashed #b8d0e5;
+      padding: 18px 0;
+      flex-wrap: wrap;
+      gap: 20px;
     }
-    .status-label {
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+    }
+
+    .logo span {
+      color: #2563eb;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 40px;
       font-weight: 500;
-      color: #345e82;
+      color: #334155;
     }
-    .status-value {
-      font-family: 'SF Mono', 'Fira Code', monospace;
-      background: white;
-      padding: 0.2rem 0.9rem;
-      border-radius: 30px;
+
+    .nav-links a {
+      transition: color 0.15s;
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover {
+      color: #2563eb;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    /* mobile menu placeholder — we use simple responsive stack */
+    .menu-icon {
+      display: none;
+      font-size: 1.6rem;
+      color: #0f172a;
+    }
+
+    /* --- hero section --- */
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      padding: 40px 0 80px;
+      flex-wrap: wrap;
+    }
+
+    .hero-content {
+      flex: 1 1 380px;
+    }
+
+    .hero-content .badge {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #1e40af;
       font-weight: 600;
-      color: #004d99;
-      border: 1px solid #ccdceb;
-      font-size: 0.9rem;
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+      padding: 6px 16px;
+      border-radius: 40px;
+      margin-bottom: 24px;
     }
-    .reset-icon {
-      margin-left: 0.3rem;
-      cursor: pointer;
-      opacity: 0.6;
-      transition: opacity 0.2s;
-      font-size: 1.1rem;
+
+    .hero-content h1 {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      color: #0f172a;
+      margin-bottom: 20px;
     }
-    .reset-icon:hover {
-      opacity: 1;
+
+    .hero-content h1 span {
+      color: #2563eb;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      color: #475569;
+      max-width: 540px;
+      margin-bottom: 32px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .hero-visual {
+      flex: 1 1 380px;
+      background: linear-gradient(145deg, #dbeafe, #eff6ff);
+      border-radius: 32px;
+      padding: 24px;
+      box-shadow: 0 25px 40px -16px rgba(0, 0, 0, 0.15);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 260px;
+    }
+
+    .hero-visual i {
+      font-size: 6rem;
+      color: #2563eb;
+      opacity: 0.8;
+    }
+
+    /* --- features / cards section --- */
+    .features {
+      padding: 60px 0 40px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .section-header h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: #475569;
+      font-size: 1.15rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 32px 24px;
+      box-shadow: 0 8px 20px -8px rgba(0, 0, 0, 0.08);
+      border: 1px solid #eef2f6;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 32px -12px rgba(0, 0, 0, 0.12);
+    }
+
+    .card-icon {
+      background: #e0e7ff;
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .card-icon i {
+      font-size: 1.8rem;
+      color: #2563eb;
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #0f172a;
+    }
+
+    .card p {
+      color: #475569;
+      line-height: 1.6;
+    }
+
+    /* --- CTA banner --- */
+    .cta-banner {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      border-radius: 40px;
+      padding: 60px 40px;
+      margin: 60px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .cta-text h2 {
+      color: #ffffff;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .cta-text p {
+      color: #cbd5e1;
+      font-size: 1.15rem;
+      max-width: 500px;
+    }
+
+    .cta-banner .btn-primary {
+      background: #ffffff;
+      color: #0f172a;
+      box-shadow: 0 8px 18px -6px rgba(0, 0, 0, 0.3);
+      white-space: nowrap;
+    }
+
+    .cta-banner .btn-primary:hover {
+      background: #f1f5f9;
+      transform: translateY(-2px);
+    }
+
+    /* --- footer --- */
+    .footer {
+      border-top: 1px solid #e2e8f0;
+      padding: 40px 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      color: #64748b;
+      font-size: 0.95rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover {
+      color: #2563eb;
+    }
+
+    .footer .social {
+      display: flex;
+      gap: 18px;
+      font-size: 1.2rem;
+    }
+
+    .footer .social a {
+      color: #64748b;
+      transition: color 0.2s;
+    }
+
+    .footer .social a:hover {
+      color: #2563eb;
+    }
+
+    /* --- responsive --- */
+    @media (max-width: 800px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        display: none; /* simple mobile: hide nav links (could use JS toggle) */
+      }
+
+      .menu-icon {
+        display: block;
+        cursor: pointer;
+      }
+
+      .nav-actions {
+        margin-left: auto;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 20px 0 60px;
+      }
+
+      .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .cta-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 24px;
+      }
+
+      .cta-text p {
+        margin: 0 auto;
+      }
+
+      .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h2>
-      ✔️ Check
-      <span>demo</span>
-    </h2>
-    <p class="sub">Simple HTML checks — select any and press “Check”.</p>
 
-    <div class="check-group" id="checkboxGroup">
-      <div class="check-item">
-        <input type="checkbox" id="opt1" value="Option 1">
-        <label for="opt1">
-          Option 1
-          <small>First simple item</small>
-        </label>
+  <!-- header / navigation -->
+  <header class="container">
+    <nav class="navbar">
+      <div class="logo">Nova<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-outline">Log in</a>
+        <a href="#" class="btn btn-primary">Get started</a>
+        <i class="fas fa-bars menu-icon"></i>
       </div>
-      <div class="check-item">
-        <input type="checkbox" id="opt2" value="Option 2">
-        <label for="opt2">
-          Option 2
-          <small>Second simple item</small>
-        </label>
+    </nav>
+  </header>
+
+  <!-- main content -->
+  <main>
+    <!-- hero section -->
+    <section class="container hero">
+      <div class="hero-content">
+        <span class="badge">✨ new · v2.0 released</span>
+        <h1>Launch your <span>next idea</span> with confidence</h1>
+        <p>A modern template built for startups, creators and teams. Clean, responsive and ready to use.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary">Start free trial</a>
+          <a href="#" class="btn btn-outline">Learn more</a>
+        </div>
       </div>
-      <div class="check-item">
-        <input type="checkbox" id="opt3" value="Option 3">
-        <label for="opt3">
-          Option 3
-          <small>Third simple item</small>
-        </label>
+      <div class="hero-visual">
+        <!-- simple placeholder icon – you can replace with an image or illustration -->
+        <i class="fas fa-rocket"></i>
+      </div>
+    </section>
+
+    <!-- features cards -->
+    <section class="container features">
+      <div class="section-header">
+        <h2>Everything you need</h2>
+        <p>Built with simplicity in mind, packed with powerful tools to help you grow.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Lightning fast</h3>
+          <p>Optimized for speed, our template delivers a seamless experience on any device.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Fully responsive</h3>
+          <p>Looks perfect on desktop, tablet and phone — no extra tweaks needed.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-palette"></i></div>
+          <h3>Customizable</h3>
+          <p>Easily adapt colors, fonts, and layout to match your brand identity.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7 support</h3>
+          <p>We’re here for you anytime. Get help from our friendly support team.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- call to action banner -->
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-text">
+          <h2>Ready to get started?</h2>
+          <p>Join thousands of happy customers already using Nova template.</p>
+        </div>
+        <a href="#" class="btn btn-primary">Sign up free →</a>
       </div>
     </div>
+  </main>
 
-    <button class="btn-check" id="checkBtn">
-      🔍 Check selected
-    </button>
-
-    <div class="status">
-      <span class="status-label">Result:</span>
-      <span class="status-value" id="resultDisplay">none</span>
-      <span class="reset-icon" id="resetBtn" title="Reset all checks">↻</span>
+  <!-- footer -->
+  <footer class="container footer">
+    <div>© 2025 Nova template. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Status</a>
+      <a href="#">Help</a>
     </div>
-  </div>
+    <div class="social">
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </footer>
 
-  <script>
-    (function() {
-      const checkBtn = document.getElementById('checkBtn');
-      const resultDisplay = document.getElementById('resultDisplay');
-      const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-      const resetBtn = document.getElementById('resetBtn');
-
-      // Function to gather checked values and update display
-      function updateCheckResult() {
-        const checked = [];
-        checkboxes.forEach(cb => {
-          if (cb.checked) checked.push(cb.value);
-        });
-        resultDisplay.textContent = checked.length ? checked.join(', ') : 'none';
-      }
-
-      // Check button – reads checkboxes and shows result
-      checkBtn.addEventListener('click', updateCheckResult);
-
-      // Optional: live update when toggling any checkbox
-      checkboxes.forEach(cb => {
-        cb.addEventListener('change', updateCheckResult);
-      });
-
-      // Reset all checkboxes and result
-      resetBtn.addEventListener('click', function() {
-        checkboxes.forEach(cb => cb.checked = false);
-        updateCheckResult();
-      });
-
-      // Run once to show initial state (none)
-      updateCheckResult();
-    })();
-  </script>
 </body>
 </html>
+```
