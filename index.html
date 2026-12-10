@@ -2,99 +2,180 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Dr. Ismaeil A. Sarsari – Department of Physics, Isfahan University of Technology</title>
-<meta name="description" content="Homepage of Dr. Ismaeil A. Sarsari: , publications, teaching and contact.">
+<title>Your Name – Researcher</title>
+<meta name="description" content="Personal academic homepage: research, news, publications, experience, skills and network.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta property="og:title" content="Dr. Ismaeil A. Sarsari">
-<meta property="og:description" content=", publications and teaching in physics.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+<style>
+:root{--blue:#1a73e8;--bg:#fff;--alt:#f8f9fa;--card:#fff;--text:#202124;--muted:#5f6368;--line:#dadce0;--shadow:0 1px 2px rgba(60,64,67,.3),0 2px 6px 2px rgba(60,64,67,.15);color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--blue:#8ab4f8;--bg:#202124;--alt:#292a2d;--card:#2d2e31;--text:#e8eaed;--muted:#9aa0a6;--line:#3c4043;--shadow:0 1px 3px rgba(0,0,0,.6);color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Google Sans",Roboto,"Segoe UI","Helvetica Neue",Arial,sans-serif}
+a{color:var(--blue)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .in{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font-size:20px;font-weight:600;text-decoration:none;color:var(--text);white-space:nowrap}
+nav{display:flex;gap:2px;overflow-x:auto}
+nav a{padding:8px 14px;border-radius:20px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px;white-space:nowrap}
+nav a:hover{background:var(--alt);color:var(--blue)}
+.hero{background:linear-gradient(135deg,#1a73e8 0%,#6c4cd8 55%,#d93f87 100%);color:#fff;padding:90px 24px 100px}
+.hero .in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 200px;gap:40px;align-items:center}
+.hero small{text-transform:uppercase;letter-spacing:.12em;opacity:.9;font-size:13px}
+.hero h1{font-size:clamp(2.3rem,6vw,3.8rem);line-height:1.08;margin:8px 0 12px;font-weight:500;letter-spacing:-.02em}
+.hero p{font-size:1.1rem;margin:0 0 26px;max-width:58ch;opacity:.96}
+.avatar{width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.22);border:5px solid #fff;display:grid;place-items:center;font-size:64px;justify-self:end}
+.btn{display:inline-block;padding:11px 26px;border-radius:24px;font-weight:600;text-decoration:none;margin:4px 8px 4px 0}
+.btn.fill{background:#fff;color:#1a56b8}
+.btn.line{border:2px solid #fff;color:#fff}
+section{padding:72px 24px}
+section:nth-of-type(even){background:var(--alt)}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font-size:2rem;font-weight:500;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 32px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.card{background:var(--card);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.card:hover{transform:translateY(-4px)}
+.thumb{height:130px;display:grid;place-items:center;font-size:42px;color:#fff}
+.t1{background:linear-gradient(135deg,#1a73e8,#4285f4)}
+.t2{background:linear-gradient(135deg,#188038,#34a853)}
+.t3{background:linear-gradient(135deg,#e37400,#fbbc04)}
+.body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--blue)}
+.card h3{margin:0;font-size:1.15rem;font-weight:500}
+.card p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.card a.more{font-weight:600;text-decoration:none;margin-top:8px}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 18px}
+.tl li::before{content:"";position:absolute;left:-30px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
+section:nth-of-type(even) .tl li::before{border-color:var(--alt)}
+.date{font-size:13px;font-weight:700;color:var(--blue)}
+.tl h3{margin:2px 0 2px;font-size:1.05rem;font-weight:500}
+.tl p{margin:0;color:var(--muted);font-size:15px}
+.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:12px;background:var(--alt);border:1px solid var(--line);color:var(--muted);margin-left:6px}
+.yearh{font-size:1.2rem;font-weight:600;margin:28px 0 8px;color:var(--blue)}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:16px 20px;margin-bottom:12px}
+.pubs b{font-weight:500}
+.pubs span{display:block;color:var(--muted);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:14px}
+.skills h3{margin:24px 0 10px;font-size:1.05rem;font-weight:500}
+.net .card .body{padding:18px 20px}
+.net h3{font-size:1.05rem}
+.contact{margin-top:56px;background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.contact p{margin:4px 0 0;color:var(--muted)}
+.contact .btn{background:var(--blue);color:#fff;margin:0}
+@media (prefers-color-scheme:dark){.contact .btn{color:#202124}}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 24px 40px;border-top:1px solid var(--line)}
+@media (max-width:760px){.hero .in{grid-template-columns:1fr}.avatar{justify-self:start;width:120px;height:120px;font-size:40px;order:-1}header .in{flex-direction:column;align-items:flex-start;gap:4px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
 </head>
 <body>
 
-<header class="top"><div class="in">
-  <div class="brand">IUT <span>Isfahan</span></div>
-  <small>Department of Physics &nbsp;|&nbsp; Quantum Simulation of Materials Group</small>
+<header><div class="in">
+  <a class="logo" href="#top">Your Name</a>
+  <nav aria-label="Main">
+    <a href="#research">Research</a>
+    <a href="#news">News</a>
+    <a href="#publications">Publications</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#network">Network</a>
+  </nav>
 </div></header>
 
-<nav aria-label="Main"><div class="in">
-  <a href="#about">About</a>
-  <a href="#"></a>
-  <a href="#publications">Publications</a>
-  <a href="#teaching">Teaching</a>
-  <a href="#group">Group</a>
-  <a href="#contact">Contact</a>
-</div></nav>
-
-<main>
-  <div class="hero" id="about">
-    <img class="photo" src="assets/photo.png" alt="Portrait of Dr. Ismaeil A. Sarsari" width="200" height="267">
-    <div>
-      <h1>Dr. Ismaeil A. Sarsari</h1>
-      <p class="role">Full Professor of Experimental Physics</p>
-      <p>I lead a  group working on light–matter interaction in nanostructured solids. Our aim is to understand how electrons and photons behave at small scales and to turn that understanding into new sensors and devices. I teach introductory and advanced physics to students in engineering and the natural sciences.</p>
-      <p><a href="#publications">Selected publications</a> · <a href="#contact">Get in touch</a></p>
-    </div>
+<div class="hero" id="top"><div class="in">
+  <div>
+    <small>Your Title</small>
+    <h1>Your Name, PhD</h1>
+    <p>Researcher at Your Institute. I use simulation and data-driven methods to study your topic, from small-scale mechanisms to collective behaviour.</p>
+    <a class="btn fill" href="#research">My research</a><a class="btn line" href="#publications">Publications</a>
   </div>
+  <div class="avatar" aria-hidden="true">👋</div>
+</div></div>
 
-  <section id="">
-    <h2>Research</h2>
-    <div class="areas">
-      <div><h3>Nano-optics</h3><p>Controlling light below the diffraction limit with plasmonic and dielectric structures.</p></div>
-      <div><h3>Quantum materials</h3><p>Spectroscopy of strongly correlated oxides under strain and applied fields.</p></div>
-      <div><h3>Sensing devices</h3><p>Integrated detectors for chemical and biomedical measurements.</p></div>
-    </div>
-  </section>
+<section id="research"><div class="wrap">
+  <h2>Research</h2>
+  <p class="lead">What I work on. Replace these cards with your own projects.</p>
+  <div class="grid">
+    <article class="card"><div class="thumb t1" aria-hidden="true">🧬</div><div class="body"><span class="tag">New paper · Journal · 2026</span><h3>Title of your latest paper</h3><p>Two sentences on the question you asked and the main result you found.</p><a class="more" href="#">Read paper →</a></div></article>
+    <article class="card"><div class="thumb t2" aria-hidden="true">⚙️</div><div class="body"><span class="tag">Topic area one</span><h3>First research theme</h3><p>Short description of the theme, the methods and why it matters.</p><a class="more" href="#">Read paper →</a></div></article>
+    <article class="card"><div class="thumb t3" aria-hidden="true">💻</div><div class="body"><span class="tag">Open-source code</span><h3>Second research theme</h3><p>Short description of the theme, the methods and why it matters.</p><a class="more" href="#">View on GitHub →</a></div></article>
+  </div>
+</div></section>
 
-  <section id="publications">
-    <h2>Selected publications</h2>
-    <ul class="pubs">
-      <li><span class="yr">2026</span>A. Muster, B. Beispiel, C. Example. <strong>Title of a recent paper</strong>. <em>Physical Review B</em> 113, 045101. <a href="https://doi.org/">DOI</a></li>
-      <li><span class="yr">2025</span>D. Sample, A. Muster. <strong>Title of another paper</strong>. <em>Nature Photonics</em> 19, 112–118. <a href="https://doi.org/">DOI</a></li>
-      <li><span class="yr">2024</span>A. Muster et al. <strong>Title of a third paper</strong>. <em>Nano Letters</em> 24, 3301–3308. <a href="https://doi.org/">DOI</a></li>
-    </ul>
-    <p><a href="https://scholar.google.com/">Google Scholar profile</a></p>
-  </section>
+<section id="news"><div class="wrap">
+  <h2>News</h2>
+  <p class="lead">Papers, talks, grants and other recent activities.</p>
+  <ul class="tl">
+    <li><span class="date">Dec 2026</span><h3>Preprint posted <span class="badge">Preprint</span></h3><p>Title of your preprint, posted on arXiv.</p></li>
+    <li><span class="date">Oct 2026</span><h3>Paper published <span class="badge">Paper</span></h3><p>Title of your paper, published in Journal Name.</p></li>
+    <li><span class="date">Mar 2026</span><h3>Talk at a conference <span class="badge">Talk</span></h3><p>Title of your talk, Conference Name, City.</p></li>
+    <li><span class="date">Apr 2025</span><h3>Research grant awarded <span class="badge">Grant</span></h3><p>Funding body, for research on your topic.</p></li>
+  </ul>
+</div></section>
 
-  <section id="teaching">
-    <h2>Teaching</h2>
-    <div class="tbl"><table>
-      <thead><tr><th>Course</th><th>Level</th><th>Semester</th></tr></thead>
-      <tbody>
-        <tr><td>Physics I</td><td>Bachelor, 1st year</td><td>Autumn</td></tr>
-        <tr><td>Physics II</td><td>Bachelor, 1st year</td><td>Spring</td></tr>
-        <tr><td>Solid State Optics</td><td>Master</td><td>Autumn</td></tr>
-      </tbody>
-    </table></div>
-  </section>
+<section id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <p class="lead">Peer-reviewed papers and preprints. See also <a href="https://scholar.google.com/">Google Scholar</a>.</p>
+  <div class="yearh">2026</div>
+  <ul class="pubs">
+    <li><b>Title of your most recent paper</b><span>Y. Name, A. Coauthor, B. Coauthor · Journal Name 9, 327 (2026) · <a href="#">DOI</a></span></li>
+    <li><b>Title of a preprint</b><span>Y. Name, C. Coauthor · arXiv:0000.00000 (2026) · <a href="#">arXiv</a></span></li>
+  </ul>
+  <div class="yearh">2025</div>
+  <ul class="pubs">
+    <li><b>Title of another paper</b><span>Y. Name, et al. · Journal Name (2025) · <a href="#">DOI</a></span></li>
+  </ul>
+  <div class="yearh">2024</div>
+  <ul class="pubs">
+    <li><b>Title of an earlier paper</b><span>Y. Name, D. Coauthor · Journal Name 161, 134907 (2024) · <a href="#">DOI</a></span></li>
+  </ul>
+</div></section>
 
-  <section id="group">
-    <h2>Group</h2>
-    <div class="areas">
-      <div><h3>Dr. Beispiel</h3><p>Postdoctoral er</p></div>
-      <div><h3>C. Example</h3><p>Doctoral student</p></div>
-      <div><h3>D. Sample</h3><p>Doctoral student</p></div>
-    </div>
-  </section>
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">Positions and education.</p>
+  <ul class="tl">
+    <li><span class="date">2024 – present</span><h3>Postdoctoral Researcher</h3><p>Your Institute, City, Country. One line on what you work on.</p></li>
+    <li><span class="date">2020 – 2024</span><h3>PhD in Your Field</h3><p>Your University. Thesis title and supervisor.</p></li>
+    <li><span class="date">2018 – 2020</span><h3>Research Assistant</h3><p>Your University. One line about the work.</p></li>
+    <li><span class="date">2015 – 2018</span><h3>M.Sc. in Your Field</h3><p>Your University.</p></li>
+  </ul>
+</div></section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact">
-      <div>
-        <p><strong>Dr. Ismaeil A. Sarsari</strong></p>
-        <p>Quantum Simulation of Materials Group<br>Isfahan University of Technology, HPT H 12<br>Auguste-Piccard-Hof 1<br>8093 Zürich, Switzerland</p>
-      </div>
-      <div>
-        <p>Email: <a href="mailto:abdolhosseini@iut.ac.ir">abdolhosseini@iut.ac.ir</a></p>
-        <p>Phone: +41 44 000 00 00</p>
-        <p>Office hours: Tuesdays, 14:00–16:00</p>
-      </div>
-    </div>
-  </section>
-</main>
+<section id="skills"><div class="wrap skills">
+  <h2>Skills</h2>
+  <p class="lead">Tools and methods I use regularly.</p>
+  <h3>Simulation and modelling</h3>
+  <div class="chips"><span class="chip">LAMMPS</span><span class="chip">GROMACS</span><span class="chip">VASP</span><span class="chip">Quantum ESPRESSO</span></div>
+  <h3>Programming</h3>
+  <div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">Bash</span><span class="chip">MATLAB</span></div>
+  <h3>Data science and ML</h3>
+  <div class="chips"><span class="chip">NumPy</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">Jupyter</span></div>
+  <h3>Tools</h3>
+  <div class="chips"><span class="chip">Linux / HPC</span><span class="chip">Git</span><span class="chip">LaTeX</span><span class="chip">Inkscape</span></div>
+</div></section>
 
-<footer><div class="in">© 2026 Dr. Ismaeil A. Sarsari</div></footer>
+<section id="network"><div class="wrap net">
+  <h2>Network</h2>
+  <p class="lead">Collaborators and partner institutions.</p>
+  <div class="grid">
+    <article class="card"><div class="body"><h3>University One</h3><p>City, Country<br>Prof. Collaborator A · Prof. Collaborator B</p></div></article>
+    <article class="card"><div class="body"><h3>University Two</h3><p>City, Country<br>Dr. Collaborator C</p></div></article>
+    <article class="card"><div class="body"><h3>Institute Three</h3><p>City, Country<br>Prof. Collaborator D</p></div></article>
+    <article class="card"><div class="body"><h3>University Four</h3><p>City, Country<br>Dr. Collaborator E · Dr. Collaborator F</p></div></article>
+  </div>
+  <div class="contact">
+    <div><strong>Get in touch</strong><p>Open to collaborations, student projects and talk invitations.</p></div>
+    <a class="btn" href="mailto:you@example.com">you@example.com</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Your Name · Hosted on GitHub Pages</footer>
 
 </body>
 </html>
