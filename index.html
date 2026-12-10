@@ -1,181 +1,715 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<title>Your Name – Researcher</title>
-<meta name="description" content="Personal academic homepage: research, news, publications, experience, skills and network.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
-<style>
-:root{--blue:#1a73e8;--bg:#fff;--alt:#f8f9fa;--card:#fff;--text:#202124;--muted:#5f6368;--line:#dadce0;--shadow:0 1px 2px rgba(60,64,67,.3),0 2px 6px 2px rgba(60,64,67,.15);color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--blue:#8ab4f8;--bg:#202124;--alt:#292a2d;--card:#2d2e31;--text:#e8eaed;--muted:#9aa0a6;--line:#3c4043;--shadow:0 1px 3px rgba(0,0,0,.6);color-scheme:dark}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Google Sans",Roboto,"Segoe UI","Helvetica Neue",Arial,sans-serif}
-a{color:var(--blue)}
-a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .in{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.logo{font-size:20px;font-weight:600;text-decoration:none;color:var(--text);white-space:nowrap}
-nav{display:flex;gap:2px;overflow-x:auto}
-nav a{padding:8px 14px;border-radius:20px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px;white-space:nowrap}
-nav a:hover{background:var(--alt);color:var(--blue)}
-.hero{background:linear-gradient(135deg,#1a73e8 0%,#6c4cd8 55%,#d93f87 100%);color:#fff;padding:90px 24px 100px}
-.hero .in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 200px;gap:40px;align-items:center}
-.hero small{text-transform:uppercase;letter-spacing:.12em;opacity:.9;font-size:13px}
-.hero h1{font-size:clamp(2.3rem,6vw,3.8rem);line-height:1.08;margin:8px 0 12px;font-weight:500;letter-spacing:-.02em}
-.hero p{font-size:1.1rem;margin:0 0 26px;max-width:58ch;opacity:.96}
-.avatar{width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.22);border:5px solid #fff;display:grid;place-items:center;font-size:64px;justify-self:end}
-.btn{display:inline-block;padding:11px 26px;border-radius:24px;font-weight:600;text-decoration:none;margin:4px 8px 4px 0}
-.btn.fill{background:#fff;color:#1a56b8}
-.btn.line{border:2px solid #fff;color:#fff}
-section{padding:72px 24px}
-section:nth-of-type(even){background:var(--alt)}
-.wrap{max-width:1100px;margin:0 auto}
-h2{font-size:2rem;font-weight:500;margin:0 0 8px}
-.lead{color:var(--muted);margin:0 0 32px;max-width:60ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
-.card{background:var(--card);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
-.card:hover{transform:translateY(-4px)}
-.thumb{height:130px;display:grid;place-items:center;font-size:42px;color:#fff}
-.t1{background:linear-gradient(135deg,#1a73e8,#4285f4)}
-.t2{background:linear-gradient(135deg,#188038,#34a853)}
-.t3{background:linear-gradient(135deg,#e37400,#fbbc04)}
-.body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
-.tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--blue)}
-.card h3{margin:0;font-size:1.15rem;font-weight:500}
-.card p{margin:0;color:var(--muted);font-size:15px;flex:1}
-.card a.more{font-weight:600;text-decoration:none;margin-top:8px}
-.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--line)}
-.tl li{position:relative;padding:0 0 26px 18px}
-.tl li::before{content:"";position:absolute;left:-30px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
-section:nth-of-type(even) .tl li::before{border-color:var(--alt)}
-.date{font-size:13px;font-weight:700;color:var(--blue)}
-.tl h3{margin:2px 0 2px;font-size:1.05rem;font-weight:500}
-.tl p{margin:0;color:var(--muted);font-size:15px}
-.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:12px;background:var(--alt);border:1px solid var(--line);color:var(--muted);margin-left:6px}
-.yearh{font-size:1.2rem;font-weight:600;margin:28px 0 8px;color:var(--blue)}
-.pubs{list-style:none;margin:0;padding:0}
-.pubs li{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:16px 20px;margin-bottom:12px}
-.pubs b{font-weight:500}
-.pubs span{display:block;color:var(--muted);font-size:14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{padding:6px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:14px}
-.skills h3{margin:24px 0 10px;font-size:1.05rem;font-weight:500}
-.net .card .body{padding:18px 20px}
-.net h3{font-size:1.05rem}
-.contact{margin-top:56px;background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.contact p{margin:4px 0 0;color:var(--muted)}
-.contact .btn{background:var(--blue);color:#fff;margin:0}
-@media (prefers-color-scheme:dark){.contact .btn{color:#202124}}
-footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 24px 40px;border-top:1px solid var(--line)}
-@media (max-width:760px){.hero .in{grid-template-columns:1fr}.avatar{justify-self:start;width:120px;height:120px;font-size:40px;order:-1}header .in{flex-direction:column;align-items:flex-start;gap:4px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Jane Doe · Academic Portfolio</title>
+    <meta name="description" content="Academic portfolio of Dr. Jane Doe - Assistant Professor in Computer Science & AI at Stanford University">
+    
+    <!-- Font Awesome 6 (free) for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ---------- GLOBAL & RESET ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-color: #f6f8fa;
+            --card-bg: #ffffff;
+            --text-primary: #1e2a3a;
+            --text-secondary: #4a5c6e;
+            --text-muted: #7b8ea3;
+            --accent: #3a6ea5;
+            --accent-dark: #1e2a3a;
+            --border-light: #e4e9f0;
+            --border-lighter: #eef2f6;
+            --hover-bg: #f0f4fa;
+            --badge-bg: #e9eef5;
+            --skill-bg: #eef3f9;
+            --skill-border: #d6e0eb;
+            --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.02);
+            --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.06);
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            padding: 2rem 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* main card */
+        .academic-container {
+            max-width: 1050px;
+            width: 100%;
+            background: var(--card-bg);
+            border-radius: 24px;
+            box-shadow: var(--shadow-md), var(--shadow-sm);
+            overflow: hidden;
+            padding: 2rem 2.2rem 2.5rem 2.2rem;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(0, 0, 0, 0.02);
+        }
+
+        /* header */
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            margin-bottom: 1.8rem;
+            flex-wrap: wrap;
+        }
+
+        .avatar-circle {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(145deg, var(--accent-dark), #2c3e50);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 500;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+            flex-shrink: 0;
+        }
+
+        .profile-title h1 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #0f1a2b;
+            line-height: 1.2;
+        }
+
+        .profile-title .subhead {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            margin-top: 0.25rem;
+            font-weight: 400;
+        }
+
+        .profile-title .subhead i {
+            margin-right: 6px;
+            color: var(--accent);
+            width: 1.1rem;
+        }
+
+        /* ---------- TABS ---------- */
+        .tabs-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+            border-bottom: 1.5px solid var(--border-light);
+            margin-bottom: 2rem;
+            padding-bottom: 0;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            padding: 0.7rem 1.2rem 0.9rem 1.2rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #5b6f82;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            border-bottom: 2.5px solid transparent;
+            margin-bottom: -1.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-family: inherit;
+            letter-spacing: 0.01em;
+            border-radius: 6px 6px 0 0;
+            white-space: nowrap;
+        }
+
+        .tab-btn i {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        .tab-btn:hover {
+            background: var(--hover-bg);
+            color: var(--text-primary);
+        }
+
+        .tab-btn.active {
+            color: #0f1a2b;
+            border-bottom-color: var(--accent-dark);
+            font-weight: 600;
+            background: transparent;
+        }
+
+        .tab-btn.active i {
+            opacity: 1;
+            color: var(--accent-dark);
+        }
+
+        /* ---------- TAB PANELS ---------- */
+        .tab-panel {
+            display: none;
+            animation: fade 0.2s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        @keyframes fade {
+            from { opacity: 0.3; transform: translateY(3px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* content elements */
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #0f1a2b;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        h2 i {
+            color: var(--accent);
+            font-size: 1.35rem;
+        }
+
+        .section-sub {
+            font-size: 1rem;
+            color: #4d6278;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .item {
+            display: flex;
+            gap: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-lighter);
+        }
+
+        .item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .item-icon {
+            flex-shrink: 0;
+            width: 2rem;
+            font-size: 1.2rem;
+            color: var(--accent);
+            text-align: center;
+            padding-top: 0.2rem;
+        }
+
+        .item-content h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #0f1a2b;
+            margin-bottom: 0.2rem;
+        }
+
+        .item-content .meta {
+            font-size: 0.85rem;
+            color: #5b6f82;
+            margin-bottom: 0.35rem;
+            font-weight: 400;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1rem;
+        }
+
+        .item-content .meta i {
+            margin-right: 4px;
+            color: #6b8aaa;
+        }
+
+        .item-content p {
+            color: #2d3e50;
+            font-size: 0.95rem;
+        }
+
+        .badge {
+            background: var(--badge-bg);
+            border-radius: 30px;
+            padding: 0.25rem 0.8rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            display: inline-block;
+            margin-right: 0.4rem;
+            margin-bottom: 0.3rem;
+            white-space: nowrap;
+        }
+
+        .skill-tag {
+            background: var(--skill-bg);
+            padding: 0.35rem 1rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            display: inline-block;
+            margin: 0.25rem 0.35rem 0.25rem 0;
+            border: 1px solid var(--skill-border);
+            font-weight: 450;
+        }
+
+        .network-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .network-item {
+            background: #f9fbfd;
+            border-radius: 16px;
+            padding: 1rem 1.4rem;
+            flex: 1 1 180px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border: 1px solid #e6ecf3;
+            transition: all 0.15s ease;
+        }
+
+        .network-item i {
+            font-size: 1.6rem;
+            color: var(--accent);
+            width: 2rem;
+        }
+
+        .network-item .network-text strong {
+            display: block;
+            font-weight: 600;
+            color: #0f1a2b;
+            font-size: 0.95rem;
+        }
+
+        .network-item .network-text span {
+            font-size: 0.85rem;
+            color: #4a6179;
+        }
+
+        .footer-note {
+            margin-top: 2.5rem;
+            padding-top: 1.2rem;
+            border-top: 1.5px solid var(--border-light);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        .footer-note a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer-note a:hover {
+            text-decoration: underline;
+        }
+
+        /* responsive */
+        @media (max-width: 600px) {
+            .academic-container {
+                padding: 1.5rem 1.2rem;
+            }
+            .tab-btn {
+                padding: 0.5rem 0.8rem;
+                font-size: 0.85rem;
+            }
+            .tab-btn i {
+                font-size: 0.9rem;
+            }
+            .profile-title h1 {
+                font-size: 1.5rem;
+            }
+            .item {
+                flex-direction: column;
+                gap: 0.4rem;
+            }
+            .item-icon {
+                width: auto;
+                text-align: left;
+            }
+        }
+
+        /* print styles */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .academic-container {
+                box-shadow: none;
+                border-radius: 0;
+                padding: 1rem;
+            }
+            .tabs-nav {
+                display: none;
+            }
+            .tab-panel {
+                display: block !important;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
 </head>
 <body>
+    <div class="academic-container">
+        <!-- Profile header -->
+        <div class="profile-header">
+            <div class="avatar-circle">JD</div>
+            <div class="profile-title">
+                <h1>Dr. Jane Doe</h1>
+                <div class="subhead">
+                    <i class="fas fa-graduation-cap"></i> Assistant Professor · Computer Science &amp; AI
+                </div>
+                <div class="subhead" style="font-size:0.9rem; margin-top:0.3rem;">
+                    <i class="fas fa-university"></i> Stanford University · AI Lab
+                </div>
+            </div>
+        </div>
 
-<header><div class="in">
-  <a class="logo" href="#top">Your Name</a>
-  <nav aria-label="Main">
-    <a href="#research">Research</a>
-    <a href="#news">News</a>
-    <a href="#publications">Publications</a>
-    <a href="#experience">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#network">Network</a>
-  </nav>
-</div></header>
+        <!-- TABS navigation -->
+        <div class="tabs-nav" id="tabsNav">
+            <button class="tab-btn active" data-tab="research"><i class="fas fa-flask"></i> Research</button>
+            <button class="tab-btn" data-tab="news"><i class="fas fa-newspaper"></i> News</button>
+            <button class="tab-btn" data-tab="publications"><i class="fas fa-book-open"></i> Publications</button>
+            <button class="tab-btn" data-tab="experience"><i class="fas fa-briefcase"></i> Experience</button>
+            <button class="tab-btn" data-tab="teaching"><i class="fas fa-chalkboard-teacher"></i> Teaching</button>
+            <button class="tab-btn" data-tab="skills"><i class="fas fa-code"></i> Skills</button>
+            <button class="tab-btn" data-tab="network"><i class="fas fa-users"></i> Network</button>
+        </div>
 
-<div class="hero" id="top"><div class="in">
-  <div>
-    <small>Your Title</small>
-    <h1>Your Name, PhD</h1>
-    <p>Researcher at Your Institute. I use simulation and data-driven methods to study your topic, from small-scale mechanisms to collective behaviour.</p>
-    <a class="btn fill" href="#research">My research</a><a class="btn line" href="#publications">Publications</a>
-  </div>
-  <div class="avatar" aria-hidden="true">👋</div>
-</div></div>
+        <!-- RESEARCH -->
+        <div class="tab-panel active" id="panel-research">
+            <h2><i class="fas fa-flask"></i> Research</h2>
+            <div class="section-sub">My group focuses on trustworthy machine learning, causal inference, and human‑AI collaboration.</div>
+            <div class="card-list">
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-microscope"></i></div>
+                    <div class="item-content">
+                        <h3>Robust &amp; interpretable models for healthcare</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2024 – present</div>
+                        <p>Developing uncertainty‑aware deep learning models for clinical decision support. Funded by NIH.</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="item-content">
+                        <h3>Causal representation learning</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2023 – present</div>
+                        <p>Learning disentangled representations that generalize under distribution shift. Collaboration with MPI‑IS.</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-robot"></i></div>
+                    <div class="item-content">
+                        <h3>Human‑AI teaming and alignment</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2022 – present</div>
+                        <p>Designing interactive interfaces for effective collaboration between clinicians and AI assistants.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-<section id="research"><div class="wrap">
-  <h2>Research</h2>
-  <p class="lead">What I work on. Replace these cards with your own projects.</p>
-  <div class="grid">
-    <article class="card"><div class="thumb t1" aria-hidden="true">🧬</div><div class="body"><span class="tag">New paper · Journal · 2026</span><h3>Title of your latest paper</h3><p>Two sentences on the question you asked and the main result you found.</p><a class="more" href="#">Read paper →</a></div></article>
-    <article class="card"><div class="thumb t2" aria-hidden="true">⚙️</div><div class="body"><span class="tag">Topic area one</span><h3>First research theme</h3><p>Short description of the theme, the methods and why it matters.</p><a class="more" href="#">Read paper →</a></div></article>
-    <article class="card"><div class="thumb t3" aria-hidden="true">💻</div><div class="body"><span class="tag">Open-source code</span><h3>Second research theme</h3><p>Short description of the theme, the methods and why it matters.</p><a class="more" href="#">View on GitHub →</a></div></article>
-  </div>
-</div></section>
+        <!-- NEWS -->
+        <div class="tab-panel" id="panel-news">
+            <h2><i class="fas fa-newspaper"></i> News</h2>
+            <div class="card-list">
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-bullhorn"></i></div>
+                    <div class="item-content">
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> May 2025</div>
+                        <p>Paper “Causal Discovery under Latent Confounding” accepted at ICML 2025 (Spotlight).</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-award"></i></div>
+                    <div class="item-content">
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> April 2025</div>
+                        <p>Received the <strong>NSF CAREER Award</strong> for research on trustworthy AI in healthcare.</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="item-content">
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> March 2025</div>
+                        <p>Gave an invited talk at the <em>AI in Medicine</em> symposium, Stanford.</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-users"></i></div>
+                    <div class="item-content">
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> Jan 2025</div>
+                        <p>Two new PhD students joined the lab — welcome, Priya and Lucas!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-<section id="news"><div class="wrap">
-  <h2>News</h2>
-  <p class="lead">Papers, talks, grants and other recent activities.</p>
-  <ul class="tl">
-    <li><span class="date">Dec 2026</span><h3>Preprint posted <span class="badge">Preprint</span></h3><p>Title of your preprint, posted on arXiv.</p></li>
-    <li><span class="date">Oct 2026</span><h3>Paper published <span class="badge">Paper</span></h3><p>Title of your paper, published in Journal Name.</p></li>
-    <li><span class="date">Mar 2026</span><h3>Talk at a conference <span class="badge">Talk</span></h3><p>Title of your talk, Conference Name, City.</p></li>
-    <li><span class="date">Apr 2025</span><h3>Research grant awarded <span class="badge">Grant</span></h3><p>Funding body, for research on your topic.</p></li>
-  </ul>
-</div></section>
+        <!-- PUBLICATIONS -->
+        <div class="tab-panel" id="panel-publications">
+            <h2><i class="fas fa-book-open"></i> Publications</h2>
+            <div class="section-sub">Selected recent papers. Full list on <a href="#" style="color:var(--accent);">Google Scholar</a>.</div>
+            <div class="card-list">
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-file-alt"></i></div>
+                    <div class="item-content">
+                        <h3>Robust Causal Inference with Latent Variables</h3>
+                        <div class="meta"><i class="fas fa-user"></i> J. Doe, A. Smith, M. Lee</div>
+                        <div class="meta"><i class="fas fa-book"></i> ICML 2025 (Spotlight)</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-file-alt"></i></div>
+                    <div class="item-content">
+                        <h3>Interpretable Deep Learning for Clinical Risk Prediction</h3>
+                        <div class="meta"><i class="fas fa-user"></i> J. Doe, R. Patel</div>
+                        <div class="meta"><i class="fas fa-book"></i> Nature Digital Medicine, 2025</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-file-alt"></i></div>
+                    <div class="item-content">
+                        <h3>Human‑AI Collaboration in Diagnostic Radiology</h3>
+                        <div class="meta"><i class="fas fa-user"></i> J. Doe, K. Chen, et al.</div>
+                        <div class="meta"><i class="fas fa-book"></i> CHI 2024</div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-file-alt"></i></div>
+                    <div class="item-content">
+                        <h3>Learning Disentangled Causal Representations</h3>
+                        <div class="meta"><i class="fas fa-user"></i> J. Doe, M. Lopez, Y. Wang</div>
+                        <div class="meta"><i class="fas fa-book"></i> NeurIPS 2023</div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-<section id="publications"><div class="wrap">
-  <h2>Publications</h2>
-  <p class="lead">Peer-reviewed papers and preprints. See also <a href="https://scholar.google.com/">Google Scholar</a>.</p>
-  <div class="yearh">2026</div>
-  <ul class="pubs">
-    <li><b>Title of your most recent paper</b><span>Y. Name, A. Coauthor, B. Coauthor · Journal Name 9, 327 (2026) · <a href="#">DOI</a></span></li>
-    <li><b>Title of a preprint</b><span>Y. Name, C. Coauthor · arXiv:0000.00000 (2026) · <a href="#">arXiv</a></span></li>
-  </ul>
-  <div class="yearh">2025</div>
-  <ul class="pubs">
-    <li><b>Title of another paper</b><span>Y. Name, et al. · Journal Name (2025) · <a href="#">DOI</a></span></li>
-  </ul>
-  <div class="yearh">2024</div>
-  <ul class="pubs">
-    <li><b>Title of an earlier paper</b><span>Y. Name, D. Coauthor · Journal Name 161, 134907 (2024) · <a href="#">DOI</a></span></li>
-  </ul>
-</div></section>
+        <!-- EXPERIENCE -->
+        <div class="tab-panel" id="panel-experience">
+            <h2><i class="fas fa-briefcase"></i> Experience</h2>
+            <div class="card-list">
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-building"></i></div>
+                    <div class="item-content">
+                        <h3>Assistant Professor</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2022 – present</div>
+                        <p>Stanford University, Computer Science. Lead the Trustworthy AI Lab.</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-building"></i></div>
+                    <div class="item-content">
+                        <h3>Research Scientist (part‑time)</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2021 – 2022</div>
+                        <p>Google Research, Brain Team. Worked on causal representation learning.</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-building"></i></div>
+                    <div class="item-content">
+                        <h3>Postdoctoral Fellow</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2020 – 2021</div>
+                        <p>MIT CSAIL. Advisors: Prof. X and Prof. Y. Focus on robust ML.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-<section id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  <p class="lead">Positions and education.</p>
-  <ul class="tl">
-    <li><span class="date">2024 – present</span><h3>Postdoctoral Researcher</h3><p>Your Institute, City, Country. One line on what you work on.</p></li>
-    <li><span class="date">2020 – 2024</span><h3>PhD in Your Field</h3><p>Your University. Thesis title and supervisor.</p></li>
-    <li><span class="date">2018 – 2020</span><h3>Research Assistant</h3><p>Your University. One line about the work.</p></li>
-    <li><span class="date">2015 – 2018</span><h3>M.Sc. in Your Field</h3><p>Your University.</p></li>
-  </ul>
-</div></section>
+        <!-- TEACHING -->
+        <div class="tab-panel" id="panel-teaching">
+            <h2><i class="fas fa-chalkboard-teacher"></i> Teaching</h2>
+            <div class="card-list">
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-chalkboard"></i></div>
+                    <div class="item-content">
+                        <h3>CS 329: Trustworthy Machine Learning</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> Winter 2025, Stanford</div>
+                        <p>Graduate seminar covering robustness, fairness, causality and interpretability. <span class="badge">4.9/5.0</span></p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-chalkboard"></i></div>
+                    <div class="item-content">
+                        <h3>CS 224N: NLP with Deep Learning</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> Fall 2024, Stanford (co‑instructor)</div>
+                        <p>Guest lectures on causal inference in NLP. <span class="badge">4.8/5.0</span></p>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-icon"><i class="fas fa-chalkboard"></i></div>
+                    <div class="item-content">
+                        <h3>Machine Learning (Summer School)</h3>
+                        <div class="meta"><i class="fas fa-calendar-alt"></i> July 2024, MLSS</div>
+                        <p>Invited lecturer, 2‑week module on causal discovery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-<section id="skills"><div class="wrap skills">
-  <h2>Skills</h2>
-  <p class="lead">Tools and methods I use regularly.</p>
-  <h3>Simulation and modelling</h3>
-  <div class="chips"><span class="chip">LAMMPS</span><span class="chip">GROMACS</span><span class="chip">VASP</span><span class="chip">Quantum ESPRESSO</span></div>
-  <h3>Programming</h3>
-  <div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">Bash</span><span class="chip">MATLAB</span></div>
-  <h3>Data science and ML</h3>
-  <div class="chips"><span class="chip">NumPy</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">Jupyter</span></div>
-  <h3>Tools</h3>
-  <div class="chips"><span class="chip">Linux / HPC</span><span class="chip">Git</span><span class="chip">LaTeX</span><span class="chip">Inkscape</span></div>
-</div></section>
+        <!-- SKILLS -->
+        <div class="tab-panel" id="panel-skills">
+            <h2><i class="fas fa-code"></i> Skills</h2>
+            <div style="margin-top:0.5rem;">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">PyTorch</span>
+                <span class="skill-tag">TensorFlow</span>
+                <span class="skill-tag">JAX</span>
+                <span class="skill-tag">Causal Inference</span>
+                <span class="skill-tag">Probabilistic Modeling</span>
+                <span class="skill-tag">Deep Learning</span>
+                <span class="skill-tag">R</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">LaTeX</span>
+                <span class="skill-tag">Scientific Writing</span>
+                <span class="skill-tag">Mentoring</span>
+                <span class="skill-tag">Grant Writing</span>
+            </div>
+            <div style="margin-top:1.5rem;">
+                <p style="font-size:0.95rem; color:#2d3e50;"><i class="fas fa-check-circle" style="color:var(--accent); margin-right:6px;"></i> <strong>Languages:</strong> English (native), Spanish (fluent), French (basic)</p>
+            </div>
+        </div>
 
-<section id="network"><div class="wrap net">
-  <h2>Network</h2>
-  <p class="lead">Collaborators and partner institutions.</p>
-  <div class="grid">
-    <article class="card"><div class="body"><h3>University One</h3><p>City, Country<br>Prof. Collaborator A · Prof. Collaborator B</p></div></article>
-    <article class="card"><div class="body"><h3>University Two</h3><p>City, Country<br>Dr. Collaborator C</p></div></article>
-    <article class="card"><div class="body"><h3>Institute Three</h3><p>City, Country<br>Prof. Collaborator D</p></div></article>
-    <article class="card"><div class="body"><h3>University Four</h3><p>City, Country<br>Dr. Collaborator E · Dr. Collaborator F</p></div></article>
-  </div>
-  <div class="contact">
-    <div><strong>Get in touch</strong><p>Open to collaborations, student projects and talk invitations.</p></div>
-    <a class="btn" href="mailto:you@example.com">you@example.com</a>
-  </div>
-</div></section>
+        <!-- NETWORK -->
+        <div class="tab-panel" id="panel-network">
+            <h2><i class="fas fa-users"></i> Network</h2>
+            <div class="section-sub">Collaborators, affiliations, and academic connections.</div>
+            <div class="network-grid">
+                <div class="network-item">
+                    <i class="fas fa-university"></i>
+                    <div class="network-text">
+                        <strong>Stanford AI Lab</strong>
+                        <span>Affiliated faculty</span>
+                    </div>
+                </div>
+                <div class="network-item">
+                    <i class="fas fa-globe"></i>
+                    <div class="network-text">
+                        <strong>MPI for Intelligent Systems</strong>
+                        <span>Research partner</span>
+                    </div>
+                </div>
+                <div class="network-item">
+                    <i class="fas fa-hospital"></i>
+                    <div class="network-text">
+                        <strong>Stanford Medicine</strong>
+                        <span>Clinical collaboration</span>
+                    </div>
+                </div>
+                <div class="network-item">
+                    <i class="fas fa-microchip"></i>
+                    <div class="network-text">
+                        <strong>Google Research</strong>
+                        <span>Academic alliance</span>
+                    </div>
+                </div>
+                <div class="network-item">
+                    <i class="fas fa-user-graduate"></i>
+                    <div class="network-text">
+                        <strong>PhD students</strong>
+                        <span>4 current · 3 graduated</span>
+                    </div>
+                </div>
+                <div class="network-item">
+                    <i class="fas fa-handshake"></i>
+                    <div class="network-text">
+                        <strong>Collaborators</strong>
+                        <span>12+ institutions worldwide</span>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-<footer>© 2026 Your Name · Hosted on GitHub Pages</footer>
+        <!-- footer -->
+        <div class="footer-note">
+            <i class="fas fa-code"></i> al‑folio style · 
+            <a href="https://github.com/yourusername">GitHub</a> · 
+            <a href="https://scholar.google.com">Google Scholar</a> · 
+            last updated 2025
+        </div>
+    </div>
 
+    <!-- TAB SWITCHING JAVASCRIPT -->
+    <script>
+        (function() {
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const panels = document.querySelectorAll('.tab-panel');
+
+            function activateTab(tabId) {
+                panels.forEach(panel => {
+                    panel.classList.remove('active');
+                });
+                tabButtons.forEach(btn => {
+                    btn.classList.remove('active');
+                });
+
+                const targetPanel = document.getElementById('panel-' + tabId);
+                if (targetPanel) {
+                    targetPanel.classList.add('active');
+                }
+
+                const activeButton = Array.from(tabButtons).find(btn => btn.dataset.tab === tabId);
+                if (activeButton) {
+                    activeButton.classList.add('active');
+                }
+
+                history.replaceState(null, null, '#' + tabId);
+            }
+
+            tabButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const tabId = this.dataset.tab;
+                    activateTab(tabId);
+                });
+            });
+
+            const hash = window.location.hash.substring(1);
+            const validTabs = ['research', 'news', 'publications', 'experience', 'teaching', 'skills', 'network'];
+            if (hash && validTabs.includes(hash)) {
+                activateTab(hash);
+            } else {
+                activateTab('research');
+            }
+
+            window.addEventListener('hashchange', function() {
+                const newHash = window.location.hash.substring(1);
+                if (newHash && validTabs.includes(newHash)) {
+                    activateTab(newHash);
+                }
+            });
+        })();
+    </script>
 </body>
 </html>
