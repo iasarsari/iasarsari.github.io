@@ -1,888 +1,829 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Ismaeil A. Sarsari · Academic Portfolio</title>
-    <meta name="description" content="Academic portfolio of Dr. Ismaeil A. Sarsari - Associate Professor in Physics at Isfahan University of Technology">
-    
-    <!-- Font Awesome 6 (free) for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        /* ---------- GLOBAL & RESET ---------- */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ismaeil Abdolhosseini Sarsari, Ph.D. · Professor of Physics</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: Fraunces + DM Sans (same as previous tabbed version) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-        :root {
-            --bg-color: #f6f8fa;
-            --card-bg: #ffffff;
-            --text-primary: #1e2a3a;
-            --text-secondary: #4a5c6e;
-            --text-muted: #7b8ea3;
-            --accent: #3a6ea5;
-            --accent-dark: #1e2a3a;
-            --border-light: #e4e9f0;
-            --border-lighter: #eef2f6;
-            --hover-bg: #f0f4fa;
-            --badge-bg: #e9eef5;
-            --skill-bg: #eef3f9;
-            --skill-border: #d6e0eb;
-            --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.02);
-            --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.06);
-        }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #f4f0ea;
+      color: #22201c;
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      padding: 2rem 1.2rem;
+    }
 
-        body {
-            background-color: var(--bg-color);
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: var(--text-primary);
-            padding: 2rem 1rem;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            min-height: 100vh;
-        }
+    .container {
+      max-width: 1000px;
+      width: 100%;
+      background: #fffdf9;
+      border-radius: 32px;
+      padding: 2.5rem 2.8rem;
+      box-shadow: 0 20px 45px -15px rgba(50, 35, 20, 0.12);
+      border: 1px solid #e7dfd5;
+    }
 
-        /* main card */
-        .academic-container {
-            max-width: 1050px;
-            width: 100%;
-            background: var(--card-bg);
-            border-radius: 24px;
-            box-shadow: var(--shadow-md), var(--shadow-sm);
-            overflow: hidden;
-            padding: 2rem 2.2rem 2.5rem 2.2rem;
-            transition: all 0.2s ease;
-            border: 1px solid rgba(0, 0, 0, 0.02);
-        }
+    /* ========== HEADER ========== */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      padding-bottom: 1.8rem;
+      border-bottom: 2px solid #ece4d9;
+    }
 
-        /* header */
-        .profile-header {
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-            margin-bottom: 1.8rem;
-            flex-wrap: wrap;
-        }
+    .avatar {
+      width: 130px;
+      height: 130px;
+      border-radius: 46% 54% 50% 50% / 50% 46% 54% 50%;
+      background: linear-gradient(140deg, #4a5e6b, #2d3b44);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e8edf0;
+      font-size: 3.8rem;
+      flex-shrink: 0;
+      box-shadow: 0 12px 25px -8px rgba(30, 40, 50, 0.3);
+      border: 3px solid #fffdf9;
+      outline: 2px solid #c9d3da;
+      overflow: hidden;
+    }
 
-        .avatar-circle {
-            width: 64px;
-            height: 64px;
-            background: linear-gradient(145deg, var(--accent-dark), #2c3e50);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.8rem;
-            font-weight: 500;
-            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
-            flex-shrink: 0;
-        }
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
 
-        .profile-title h1 {
-            font-size: 1.9rem;
-            font-weight: 600;
-            letter-spacing: -0.02em;
-            color: #0f1a2b;
-            line-height: 1.2;
-        }
+    .header-text {
+      flex: 1;
+      min-width: 260px;
+    }
 
-        .profile-title .subhead {
-            font-size: 1rem;
-            color: var(--text-secondary);
-            margin-top: 0.25rem;
-            font-weight: 400;
-        }
+    .header-text h1 {
+      font-family: 'Fraunces', serif;
+      font-weight: 600;
+      font-size: 2.3rem;
+      letter-spacing: -0.02em;
+      color: #2e2a24;
+      margin-bottom: 0.2rem;
+      line-height: 1.15;
+    }
 
-        .profile-title .subhead i {
-            margin-right: 6px;
-            color: var(--accent);
-            width: 1.1rem;
-        }
+    .header-text .title {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: #6b5f53;
+      margin-bottom: 0.7rem;
+    }
 
-        /* ---------- TABS ---------- */
-        .tabs-nav {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.25rem;
-            border-bottom: 1.5px solid var(--border-light);
-            margin-bottom: 2rem;
-            padding-bottom: 0;
-        }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.3rem;
+      font-size: 0.88rem;
+      margin-top: 0.4rem;
+    }
 
-        .tab-btn {
-            background: transparent;
-            border: none;
-            padding: 0.7rem 1.2rem 0.9rem 1.2rem;
-            font-size: 0.95rem;
-            font-weight: 500;
-            color: #5b6f82;
-            cursor: pointer;
-            transition: all 0.18s ease;
-            border-bottom: 2.5px solid transparent;
-            margin-bottom: -1.5px;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.45rem;
-            font-family: inherit;
-            letter-spacing: 0.01em;
-            border-radius: 6px 6px 0 0;
-            white-space: nowrap;
-        }
+    .contact-row a {
+      color: #4a3f35;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 500;
+      border-bottom: 1px dotted transparent;
+      transition: border-color 0.2s, color 0.2s;
+    }
 
-        .tab-btn i {
-            font-size: 1rem;
-            opacity: 0.8;
-        }
+    .contact-row a:hover {
+      color: #1f1a16;
+      border-bottom-color: #b0a090;
+    }
 
-        .tab-btn:hover {
-            background: var(--hover-bg);
-            color: var(--text-primary);
-        }
+    .contact-row i {
+      color: #9b8d7d;
+      width: 1.1rem;
+      text-align: center;
+    }
 
-        .tab-btn.active {
-            color: #0f1a2b;
-            border-bottom-color: var(--accent-dark);
-            font-weight: 600;
-            background: transparent;
-        }
+    /* ========== TABS ========== */
+    .tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 2rem 0 2rem;
+      border-bottom: 1px solid #e7dfd5;
+      padding-bottom: 0.2rem;
+    }
 
-        .tab-btn.active i {
-            opacity: 1;
-            color: var(--accent-dark);
-        }
+    .tab-btn {
+      background: transparent;
+      border: none;
+      padding: 0.7rem 1.4rem;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #8a7d6e;
+      cursor: pointer;
+      border-radius: 40px 40px 0 0;
+      transition: color 0.15s, background 0.15s;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      position: relative;
+      letter-spacing: 0.2px;
+    }
 
-        /* ---------- TAB PANELS ---------- */
-        .tab-panel {
-            display: none;
-            animation: fade 0.2s ease;
-        }
+    .tab-btn i {
+      font-size: 1rem;
+      color: #a89b8c;
+      transition: color 0.15s;
+    }
 
-        .tab-panel.active {
-            display: block;
-        }
+    .tab-btn:hover {
+      color: #4a3f35;
+      background: #f8f3ec;
+    }
 
-        @keyframes fade {
-            from { opacity: 0.3; transform: translateY(3px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
+    .tab-btn.active {
+      color: #2e2a24;
+      background: #f8f3ec;
+      box-shadow: inset 0 -3px 0 #4a5e6b;
+      border-radius: 12px 12px 0 0;
+    }
 
-        /* content elements */
-        h2 {
-            font-size: 1.5rem;
-            font-weight: 600;
-            letter-spacing: -0.02em;
-            color: #0f1a2b;
-            margin-bottom: 1.2rem;
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-        }
+    .tab-btn.active i {
+      color: #4a5e6b;
+    }
 
-        h2 i {
-            color: var(--accent);
-            font-size: 1.35rem;
-        }
+    /* ========== TAB PANELS ========== */
+    .tab-panel {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
 
-        .section-sub {
-            font-size: 1rem;
-            color: #4d6278;
-            margin-bottom: 1.5rem;
-        }
+    .tab-panel.active {
+      display: block;
+    }
 
-        .card-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.25rem;
-        }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
 
-        .item {
-            display: flex;
-            gap: 1rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid var(--border-lighter);
-        }
+    /* section heading inside panels */
+    .panel-heading {
+      font-family: 'Fraunces', serif;
+      font-weight: 600;
+      font-size: 1.5rem;
+      color: #2e2a24;
+      margin-bottom: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
 
-        .item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
+    .panel-heading i {
+      color: #4a5e6b;
+      font-size: 1.3rem;
+    }
 
-        .item-icon {
-            flex-shrink: 0;
-            width: 2rem;
-            font-size: 1.2rem;
-            color: var(--accent);
-            text-align: center;
-            padding-top: 0.2rem;
-        }
+    /* ========== RESEARCH PANEL ========== */
+    .research-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
 
-        .item-content h3 {
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: #0f1a2b;
-            margin-bottom: 0.2rem;
-        }
+    .research-card {
+      background: #faf6f0;
+      border-radius: 20px;
+      padding: 1.6rem 1.7rem;
+      border: 1px solid #ece2d7;
+      transition: box-shadow 0.2s, border-color 0.2s;
+    }
 
-        .item-content .meta {
-            font-size: 0.85rem;
-            color: #5b6f82;
-            margin-bottom: 0.35rem;
-            font-weight: 400;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem 1rem;
-        }
+    .research-card:hover {
+      border-color: #d9cbbd;
+      box-shadow: 0 10px 20px -12px rgba(80, 60, 40, 0.15);
+    }
 
-        .item-content .meta i {
-            margin-right: 4px;
-            color: #6b8aaa;
-        }
+    .research-card h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #3b3228;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
 
-        .item-content p {
-            color: #2d3e50;
-            font-size: 0.95rem;
-        }
+    .research-card h3 i {
+      color: #4a5e6b;
+      font-size: 1.1rem;
+    }
 
-        .item-content .links {
-            margin-top: 0.4rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-        }
+    .research-card p {
+      font-size: 0.94rem;
+      color: #5b4f43;
+      margin-bottom: 0.8rem;
+    }
 
-        .item-content .links a {
-            color: var(--accent);
-            font-size: 0.85rem;
-            text-decoration: none;
-            font-weight: 500;
-        }
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
 
-        .item-content .links a:hover {
-            text-decoration: underline;
-        }
+    .tag {
+      background: #efe7de;
+      color: #5b4f43;
+      font-size: 0.78rem;
+      padding: 0.22rem 0.8rem;
+      border-radius: 30px;
+      font-weight: 500;
+      border: 1px solid #e0d4c8;
+    }
 
-        .item-content .links a i {
-            margin-right: 3px;
-            font-size: 0.8rem;
-        }
+    /* ========== PUBLICATIONS PANEL ========== */
+    .pub-list {
+      list-style: none;
+    }
 
-        .badge {
-            background: var(--badge-bg);
-            border-radius: 30px;
-            padding: 0.25rem 0.8rem;
-            font-size: 0.8rem;
-            font-weight: 500;
-            color: var(--text-primary);
-            display: inline-block;
-            margin-right: 0.4rem;
-            margin-bottom: 0.3rem;
-            white-space: nowrap;
-        }
+    .pub-item {
+      padding: 1.1rem 1.3rem;
+      margin-bottom: 1rem;
+      border-radius: 16px;
+      background: #faf6f0;
+      border-left: 4px solid #d9cbbd;
+      transition: border-color 0.2s, background 0.2s;
+    }
 
-        .badge.alumni {
-            background: #f0f2f5;
-            color: #5b6f82;
-        }
+    .pub-item:hover {
+      border-left-color: #4a5e6b;
+      background: #f8f2ea;
+    }
 
-        .badge.ongoing {
-            background: #e6f0fa;
-            color: #2c5a8a;
-        }
+    .pub-venue-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.35rem;
+    }
 
-        .skill-tag {
-            background: var(--skill-bg);
-            padding: 0.35rem 1rem;
-            border-radius: 40px;
-            font-size: 0.9rem;
-            color: var(--text-primary);
-            display: inline-block;
-            margin: 0.25rem 0.35rem 0.25rem 0;
-            border: 1px solid var(--skill-border);
-            font-weight: 450;
-        }
+    .pub-venue {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      color: #6b5f53;
+      background: #efe7de;
+      padding: 0.2rem 0.8rem;
+      border-radius: 30px;
+    }
 
-        .network-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin-top: 0.5rem;
-        }
+    .pub-year {
+      font-size: 0.82rem;
+      color: #9b8d7d;
+      font-weight: 500;
+    }
 
-        .network-item {
-            background: #f9fbfd;
-            border-radius: 16px;
-            padding: 1rem 1.4rem;
-            flex: 1 1 180px;
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            border: 1px solid #e6ecf3;
-            transition: all 0.15s ease;
-        }
+    .pub-title {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: #2e2a24;
+      margin-bottom: 0.2rem;
+      line-height: 1.4;
+    }
 
-        .network-item i {
-            font-size: 1.6rem;
-            color: var(--accent);
-            width: 2rem;
-        }
+    .pub-authors {
+      font-size: 0.9rem;
+      color: #7a6e60;
+      font-style: italic;
+    }
 
-        .network-item .network-text strong {
-            display: block;
-            font-weight: 600;
-            color: #0f1a2b;
-            font-size: 0.95rem;
-        }
+    .pub-authors strong {
+      font-style: normal;
+      font-weight: 600;
+      color: #4a3f35;
+    }
 
-        .network-item .network-text span {
-            font-size: 0.85rem;
-            color: #4a6179;
-        }
+    .pub-doi {
+      font-size: 0.8rem;
+      color: #8a7d6e;
+      margin-top: 0.25rem;
+      word-break: break-all;
+    }
 
-        .footer-note {
-            margin-top: 2.5rem;
-            padding-top: 1.2rem;
-            border-top: 1.5px solid var(--border-light);
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            text-align: center;
-        }
+    /* ========== TEACHING PANEL ========== */
+    .teaching-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
 
-        .footer-note a {
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: 500;
-        }
+    .teaching-card {
+      background: #faf6f0;
+      border-radius: 20px;
+      padding: 1.5rem 1.7rem;
+      border: 1px solid #ece2d7;
+    }
 
-        .footer-note a:hover {
-            text-decoration: underline;
-        }
+    .teaching-card h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #3b3228;
+      margin-bottom: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
 
-        /* responsive */
-        @media (max-width: 600px) {
-            .academic-container {
-                padding: 1.5rem 1.2rem;
-            }
-            .tab-btn {
-                padding: 0.5rem 0.8rem;
-                font-size: 0.85rem;
-            }
-            .tab-btn i {
-                font-size: 0.9rem;
-            }
-            .profile-title h1 {
-                font-size: 1.5rem;
-            }
-            .item {
-                flex-direction: column;
-                gap: 0.4rem;
-            }
-            .item-icon {
-                width: auto;
-                text-align: left;
-            }
-        }
+    .teaching-card h3 i {
+      color: #4a5e6b;
+      font-size: 1rem;
+    }
 
-        /* print styles */
-        @media print {
-            body {
-                background: white;
-                padding: 0;
-            }
-            .academic-container {
-                box-shadow: none;
-                border-radius: 0;
-                padding: 1rem;
-            }
-            .tabs-nav {
-                display: none;
-            }
-            .tab-panel {
-                display: block !important;
-                page-break-inside: avoid;
-            }
-        }
-    </style>
+    .teaching-card ul {
+      list-style: none;
+    }
+
+    .teaching-card ul li {
+      font-size: 0.93rem;
+      color: #5b4f43;
+      margin-bottom: 0.7rem;
+      display: flex;
+      gap: 0.7rem;
+      align-items: flex-start;
+      line-height: 1.4;
+    }
+
+    .teaching-card ul li i {
+      color: #a89b8c;
+      font-size: 0.7rem;
+      margin-top: 0.35rem;
+      flex-shrink: 0;
+    }
+
+    .course-code {
+      font-weight: 600;
+      color: #4a3f35;
+    }
+
+    /* ========== AWARDS / GRANTS ========== */
+    .awards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .award-item {
+      display: flex;
+      gap: 1rem;
+      padding: 1rem 1.1rem;
+      background: #faf6f0;
+      border-radius: 16px;
+      border: 1px solid #ece2d7;
+      align-items: flex-start;
+    }
+
+    .award-icon {
+      width: 42px;
+      height: 42px;
+      background: #efe7de;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6b5f53;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .award-text h4 {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #2e2a24;
+      margin-bottom: 0.15rem;
+    }
+
+    .award-text p {
+      font-size: 0.86rem;
+      color: #7a6e60;
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      margin-top: 2.8rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid #ece4d9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: #9b8d7d;
+    }
+
+    .footer a {
+      color: #6b5f53;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer a:hover {
+      color: #4a3f35;
+      text-decoration: underline;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 750px) {
+      .container {
+        padding: 1.8rem;
+      }
+
+      .header {
+        gap: 1.5rem;
+      }
+
+      .header-text h1 {
+        font-size: 2rem;
+      }
+
+      .research-grid,
+      .teaching-grid,
+      .awards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tab-btn {
+        padding: 0.55rem 1rem;
+        font-size: 0.88rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 1rem 0.7rem;
+      }
+
+      .container {
+        padding: 1.3rem;
+        border-radius: 24px;
+      }
+
+      .avatar {
+        width: 100px;
+        height: 100px;
+        font-size: 2.8rem;
+      }
+
+      .header-text h1 {
+        font-size: 1.7rem;
+      }
+
+      .tabs-nav {
+        gap: 0.3rem;
+      }
+
+      .tab-btn {
+        padding: 0.45rem 0.8rem;
+        font-size: 0.8rem;
+      }
+
+      .tab-btn i {
+        font-size: 0.8rem;
+      }
+    }
+  </style>
 </head>
 <body>
-    <div class="academic-container">
-        <!-- Profile header -->
-        <div class="profile-header">
-            <img src="assets/photo.png" alt="Dr. Ismaeil A. Sarsari" class="avatar-circle">
-            <div class="profile-title">
-                <h1>Dr. Ismaeil A. Sarsari</h1>
-                <div class="subhead">
-                    <i class="fas fa-graduation-cap"></i> Associate Professor · Condensed Matter Phycics 
-                </div>
-                <div class="subhead" style="font-size:0.9rem; margin-top:0.3rem;">
-                    <i class="fas fa-university"></i> Isfahan University of Technology.
-                </div>
-            </div>
+  <div class="container">
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+      <div class="avatar">
+        <!-- Using Font Awesome icon instead of image for neutrality -->
+        <i class="fas fa-user-graduate"></i>
+      </div>
+      <div class="header-text">
+        <h1>Ismaeil Abdolhosseini Sarsari, Ph.D.</h1>
+        <div class="title">Associate Professor of Physics · Isfahan University of Technology</div>
+        <div class="contact-row">
+          <a href="mailto:abdolhosseini@iut.ac.ir"><i class="fas fa-envelope"></i> abdolhosseini@iut.ac.ir</a>
+          <a href="#"><i class="fas fa-phone-alt"></i> +98 912 5013</a>
+          <a href="#"><i class="fas fa-map-pin"></i> Dept. of Physics, IUT, Isfahan 84156-83111, Iran</a>
+          <a href="#"><i class="fab fa-linkedin"></i> ismaeil-abdolhosseini-sarsari</a>
+          <a href="#"><i class="fas fa-globe"></i> people.iut.ac.ir/en/abdolhosseini</a>
+          <a href="#"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
         </div>
+      </div>
+    </header>
 
-        <!-- TABS navigation -->
-        <div class="tabs-nav" id="tabsNav">
-            <button class="tab-btn active" data-tab="research"><i class="fas fa-flask"></i> Research</button>
-            <button class="tab-btn" data-tab="news"><i class="fas fa-newspaper"></i> News</button>
-            <button class="tab-btn" data-tab="publications"><i class="fas fa-book-open"></i> Publications</button>
-            <button class="tab-btn" data-tab="experience"><i class="fas fa-briefcase"></i> Experience</button>
-            <button class="tab-btn" data-tab="teaching"><i class="fas fa-chalkboard-teacher"></i> Teaching</button>
-            <button class="tab-btn" data-tab="students"><i class="fas fa-user-graduate"></i> Students</button>
-            <button class="tab-btn" data-tab=""><i class="fas fa-code"></i> Skills</button>
-            <button class="tab-btn" data-tab="network"><i class="fas fa-users"></i> Network</button>
+    <!-- ========== TABS NAVIGATION ========== -->
+    <nav class="tabs-nav" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="research">
+        <i class="fas fa-flask"></i> Research
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="publications">
+        <i class="fas fa-scroll"></i> Publications
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="teaching">
+        <i class="fas fa-chalkboard-teacher"></i> Teaching
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="awards">
+        <i class="fas fa-trophy"></i> Grants & Awards
+      </button>
+    </nav>
+
+    <!-- ========== TAB PANELS ========== -->
+
+    <!-- RESEARCH -->
+    <div class="tab-panel active" id="research" role="tabpanel">
+      <div class="panel-heading">
+        <i class="fas fa-microscope"></i> Research interests
+      </div>
+      <div class="research-grid">
+        <div class="research-card">
+          <h3><i class="fas fa-cube"></i> Condensed matter & materials</h3>
+          <p>First‑principles study of diluted magnetic semiconductors, Heusler alloys, and 2D materials for spintronics and magnetocaloric applications.</p>
+          <div class="tag-cloud">
+            <span class="tag">DFT</span>
+            <span class="tag">Spintronics</span>
+            <span class="tag">Heusler alloys</span>
+          </div>
         </div>
-
-        <!-- RESEARCH -->
-        <div class="tab-panel active" id="panel-research">
-            <h2><i class="fas fa-flask"></i> Research</h2>
-            <div class="section-sub">My group focuses on ...........</div>
-            <div class="card-list">
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-microscope"></i></div>
-                    <div class="item-content">
-                        <h3>Robust ------ </h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2024 – present</div>
-                        <p>Developing------.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-chart-line"></i></div>
-                    <div class="item-content">
-                        <h3>Causal -------</h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2023 – present</div>
-                        <p>Learn------.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-robot"></i></div>
-                    <div class="item-content">
-                        <h3>Human‑------</h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2022 – present</div>
-                        <p>Designing ------.</p>
-                    </div>
-                </div>
-            </div>
+        <div class="research-card">
+          <h3><i class="fas fa-atom"></i> Quantum emitters & 2D materials</h3>
+          <p>Investigating color centers in boron nitride, silicon carbide, and other 2D monolayers for quantum information and photonic applications.</p>
+          <div class="tag-cloud">
+            <span class="tag">Quantum emitters</span>
+            <span class="tag">h‑BN</span>
+            <span class="tag">SiC</span>
+          </div>
         </div>
-
-        <!-- NEWS -->
-        <div class="tab-panel" id="panel-news">
-            <h2><i class="fas fa-newspaper"></i> News</h2>
-            <div class="card-list">
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-bullhorn"></i></div>
-                    <div class="item-content">
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> May 2025</div>
-                        <p>Paper “Causal Discovery under Latent Confounding” accepted at ICML 2025 (Spotlight).</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-award"></i></div>
-                    <div class="item-content">
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> April 2025</div>
-                        <p>Received the <strong>NSF CAREER Award</strong> for research on trustworthy AI in healthcare.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-graduation-cap"></i></div>
-                    <div class="item-content">
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> March 2025</div>
-                        <p>Gave an invited talk at the <em>AI in Medicine</em> symposium, Stanford.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-users"></i></div>
-                    <div class="item-content">
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Jan 2025</div>
-                        <p>Two new PhD students joined the lab — welcome, Priya and Lucas!</p>
-                    </div>
-                </div>
-            </div>
+        <div class="research-card">
+          <h3><i class="fas fa-wave-square"></i> Electron‑phonon coupling</h3>
+          <p>Studying spin‑phonon relaxation, Raman scattering, and dephasing mechanisms in quantum materials to control coherence at room temperature.</p>
+          <div class="tag-cloud">
+            <span class="tag">Phonons</span>
+            <span class="tag">Relaxation</span>
+            <span class="tag">Raman</span>
+          </div>
         </div>
-
-        <!-- PUBLICATIONS -->
-        <div class="tab-panel" id="panel-publications">
-            <h2><i class="fas fa-book-open"></i> Publications</h2>
-            <div class="section-sub">Selected recent papers. Full list on <a href="https://scholar.google.com/citations?hl=en&user=PRxq6dcAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener" style="color:var(--accent);">Google Scholar</a>.</div>
-            <div class="card-list">
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-file-alt"></i></div>
-                    <div class="item-content">
-                        <h3>Robust Causal Inference with Latent Variables</h3>
-                        <div class="meta"><i class="fas fa-user"></i> J. Doe, A. Smith, M. Lee</div>
-                        <div class="meta"><i class="fas fa-book"></i> ICML 2025 (Spotlight)</div>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-file-alt"></i></div>
-                    <div class="item-content">
-                        <h3>Interpretable Deep Learning for Clinical Risk Prediction</h3>
-                        <div class="meta"><i class="fas fa-user"></i> J. Doe, R. Patel</div>
-                        <div class="meta"><i class="fas fa-book"></i> Nature Digital Medicine, 2025</div>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-file-alt"></i></div>
-                    <div class="item-content">
-                        <h3>Human‑AI Collaboration in Diagnostic Radiology</h3>
-                        <div class="meta"><i class="fas fa-user"></i> J. Doe, K. Chen, et al.</div>
-                        <div class="meta"><i class="fas fa-book"></i> CHI 2024</div>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-file-alt"></i></div>
-                    <div class="item-content">
-                        <h3>Learning Disentangled Causal Representations</h3>
-                        <div class="meta"><i class="fas fa-user"></i> J. Doe, M. Lopez, Y. Wang</div>
-                        <div class="meta"><i class="fas fa-book"></i> NeurIPS 2023</div>
-                    </div>
-                </div>
-            </div>
+        <div class="research-card">
+          <h3><i class="fas fa-sun"></i> Photocatalytic water splitting</h3>
+          <p>Evaluating 2D heterostructures (GeC/ReS₂, MoSe₂/MoSTe, etc.) for efficient solar‑driven hydrogen production using ab initio methods.</p>
+          <div class="tag-cloud">
+            <span class="tag">Heterostructures</span>
+            <span class="tag">Photocatalysis</span>
+            <span class="tag">Water splitting</span>
+          </div>
         </div>
-
-        <!-- EXPERIENCE -->
-        <div class="tab-panel" id="panel-experience">
-            <h2><i class="fas fa-briefcase"></i> Experience</h2>
-            <div class="card-list">
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-building"></i></div>
-                    <div class="item-content">
-                        <h3>Associate Professor</h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2022 – present</div>
-                        <p>Isfahan University of Technology, Condensed Matter Physics.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-building"></i></div>
-                    <div class="item-content">
-                        <h3>Research Scientist (part‑time)</h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2021 – 2022</div>
-                        <p>Google Research, Brain Team. Worked on causal representation learning.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-building"></i></div>
-                    <div class="item-content">
-                        <h3>Postdoctoral Fellow</h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> 2020 – 2021</div>
-                        <p>MIT CSAIL. Advisors: Prof. X and Prof. Y. Focus on robust ML.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- TEACHING -->
-        <div class="tab-panel" id="panel-teaching">
-            <h2><i class="fas fa-chalkboard-teacher"></i> Teaching</h2>
-            <div class="card-list">
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-chalkboard"></i></div>
-                    <div class="item-content">
-                        <h3>CS 329: Trustworthy Machine Learning</h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Winter 2025, Stanford</div>
-                        <p>Graduate seminar covering robustness, fairness, causality and interpretability. <span class="badge">4.9/5.0</span></p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-chalkboard"></i></div>
-                    <div class="item-content">
-                        <h3>CS 224N: NLP with Deep Learning</h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Fall 2024, Stanford (co‑instructor)</div>
-                        <p>Guest lectures on causal inference in NLP. <span class="badge">4.8/5.0</span></p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-chalkboard"></i></div>
-                    <div class="item-content">
-                        <h3>Machine Learning (Summer School)</h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> July 2024, MLSS</div>
-                        <p>Invited lecturer, 2‑week module on causal discovery.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- STUDENTS (NEW) -->
-        <div class="tab-panel" id="panel-students">
-            <h2><i class="fas fa-user-graduate"></i> Students</h2>
-            <div class="section-sub">Current students, postdocs, and alumni from the Trustworthy AI Lab.</div>
-
-            <h3 style="font-size:1.1rem; font-weight:600; color:var(--accent-dark); margin:1.4rem 0 0.9rem 0; display:flex; align-items:center; gap:0.5rem;">
-                <i class="fas fa-users" style="color:var(--accent); font-size:1rem;"></i> Current Students
-            </h3>
-            <div class="card-list">
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-circle"></i></div>
-                    <div class="item-content">
-                        <h3>Fariba Shafie <span class="badge ongoing"> PhD</span></h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Since 2023</div>
-                        <p><strong>Research:</strong> --------------.</p>
-                        <div class="links">
-                            <a href="#"><i class="fas fa-globe"></i> Website</a>
-                            <a href="#"><i class="fas fa-envelope"></i> Email</a>
-                            <a href="#"><i class="fab fa-github"></i> GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-circle"></i></div>
-                    <div class="item-content">
-                        <h3>Hossein Karimi <span class="badge ongoing"> PhD</span></h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Since 2025</div>
-                        <p><strong>Research:</strong> QED.</p>
-                        <div class="links">
-                            <a href="#"><i class="fas fa-globe"></i> Website</a>
-                            <a href="#"><i class="fas fa-envelope"></i> Email</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-circle"></i></div>
-                    <div class="item-content">
-                        <h3>Parisa Beyranvand <span class="badge ongoing"> PhD</span></h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Since 2022</div>
-                        <p><strong>Research:</strong> water Splitting.</p>
-                        <div class="links">
-                            <a href="#"><i class="fas fa-globe"></i> Website</a>
-                            <a href="#"><i class="fas fa-envelope"></i> Email</a>
-                            <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-circle"></i></div>
-                    <div class="item-content">
-                        <h3>Zahra Entezari <span class="badge ongoing"> Msc</span></h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Since 2024</div>
-                        <p><strong>Research:</strong> 2D/2D.</p>
-                        <div class="links">
-                            <a href="#"><i class="fas fa-globe"></i> Website</a>
-                            <a href="#"><i class="fas fa-envelope"></i> Email</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-circle"></i></div>
-                    <div class="item-content">
-                        <h3>Fatemeh Zamanian <span class="badge ongoing"> Msc</span></h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Since 2024</div>
-                        <p><strong>Research:</strong> 2D/2D.</p>
-                        <div class="links">
-                            <a href="#"><i class="fas fa-globe"></i> Website</a>
-                            <a href="#"><i class="fas fa-envelope"></i> Email</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-           <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-circle"></i></div>
-                    <div class="item-content">
-                        <h3>Fatemeh S. Tabatabaei <span class="badge ongoing"> Msc</span></h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Since 2024</div>
-                        <p><strong>Research:</strong> E_d.</p>
-                        <div class="links">
-                            <a href="#"><i class="fas fa-globe"></i> Website</a>
-                            <a href="#"><i class="fas fa-envelope"></i> Email</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-           <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-circle"></i></div>
-                    <div class="item-content">
-                        <h3>Amirreza Kazemi Javan <span class="badge ongoing"> Msc</span></h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Since 2024</div>
-                        <p><strong>Research:</strong> 2D/2D.</p>
-                        <div class="links">
-                            <a href="#"><i class="fas fa-globe"></i> Website</a>
-                            <a href="#"><i class="fas fa-envelope"></i> Email</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <h3 style="font-size:1.1rem; font-weight:600; color:var(--accent-dark); margin:1.8rem 0 0.9rem 0; display:flex; align-items:center; gap:0.5rem;">
-                <i class="fas fa-flask" style="color:var(--accent); font-size:1rem;"></i> Researchers
-            </h3>
-            <div class="card-list">
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-md"></i></div>
-                    <div class="item-content">
-                        <h3>Dr. Masoud Attaei <span class="badge ongoing">Postdoc</span></h3>
-                        <div class="meta"><i class="fas fa-calendar-alt"></i> Since 2024</div>
-                        <p><strong>Research:</strong> --------------.</p>
-                        <div class="links">
-                            <a href="#"><i class="fas fa-globe"></i> Website</a>
-                            <a href="#"><i class="fas fa-envelope"></i> Email</a>
-                            <a href="#"><i class="fab fa-google"></i> Scholar</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <h3 style="font-size:1.1rem; font-weight:600; color:var(--accent-dark); margin:1.8rem 0 0.9rem 0; display:flex; align-items:center; gap:0.5rem;">
-                <i class="fas fa-award" style="color:var(--accent); font-size:1rem;"></i> Alumni
-            </h3>
-            <div class="card-list">
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-check"></i></div>
-                    <div class="item-content">
-                        <h3>Dr. Nasrin Estaji <span class="badge alumni">PhD 2024</span></h3>
-                        <div class="meta"><i class="fas fa-briefcase"></i> Now: Research Scientist at Google DeepMind</div>
-                        <p><strong>Thesis:</strong> Electron-phonon coupling effect on the optical properties of the quantum emitters.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-check"></i></div>
-                    <div class="item-content">
-                        <h3>Dr. Monireh Masjedi <span class="badge alumni">PhD 2023</span></h3>
-                        <div class="meta"><i class="fas fa-briefcase"></i> Now: Associate Professor at ETH Zürich</div>
-                        <p><strong>Thesis:</strong> Learning disentangled causal representations.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-icon"><i class="fas fa-user-check"></i></div>
-                    <div class="item-content">
-                        <h3>Dr. ------- <span class="badge alumni">PhD 2022</span></h3>
-                        <div class="meta"><i class="fas fa-briefcase"></i> Now: Postdoc at MIT CSAIL</div>
-                        <p><strong>Thesis:</strong> Human‑AI teaming for diagnostic radiology.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- SKILLS -->
-        <div class="tab-panel" id="panel-skills">
-            <h2><i class="fas fa-code"></i> Skills</h2>
-            <div style="margin-top:0.5rem;">
-                <span class="skill-tag">Python</span>
-                <span class="skill-tag">Git</span>
-                <span class="skill-tag">LaTeX</span>
-                <span class="skill-tag">Scientific Writing</span>
-                <span class="skill-tag">Mentoring</span>
-                <span class="skill-tag">Grant Writing</span>
-            </div>
-            <div style="margin-top:1.5rem;">
-                <p style="font-size:0.95rem; color:#2d3e50;"><i class="fas fa-check-circle" style="color:var(--accent); margin-right:6px;"></i> <strong>Languages:</strong> Persian (native), English (fluent)</p>
-            </div>
-        </div>
-
-        <!-- NETWORK -->
-        <div class="tab-panel" id="panel-network">
-            <h2><i class="fas fa-users"></i> Network</h2>
-            <div class="section-sub">Collaborators, affiliations, and academic connections.</div>
-            <div class="network-grid">
-                <div class="network-item">
-                    <i class="fas fa-university"></i>
-                    <div class="network-text">
-                        <strong>Stanford AI Lab</strong>
-                        <span>Affiliated faculty</span>
-                    </div>
-                </div>
-                <div class="network-item">
-                    <i class="fas fa-globe"></i>
-                    <div class="network-text">
-                        <strong>MPI for Intelligent Systems</strong>
-                        <span>Research partner</span>
-                    </div>
-                </div>
-                <div class="network-item">
-                    <i class="fas fa-hospital"></i>
-                    <div class="network-text">
-                        <strong>Stanford Medicine</strong>
-                        <span>Clinical collaboration</span>
-                    </div>
-                </div>
-                <div class="network-item">
-                    <i class="fas fa-microchip"></i>
-                    <div class="network-text">
-                        <strong>Google Research</strong>
-                        <span>Academic alliance</span>
-                    </div>
-                </div>
-                <div class="network-item">
-                    <i class="fas fa-user-graduate"></i>
-                    <div class="network-text">
-                        <strong>PhD students</strong>
-                        <span>4 current · 3 graduated</span>
-                    </div>
-                </div>
-                <div class="network-item">
-                    <i class="fas fa-handshake"></i>
-                    <div class="network-text">
-                        <strong>Collaborators</strong>
-                        <span>12+ institutions worldwide</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- footer -->
-        <div class="footer-note">
-            <i class="fas fa-code"></i> al‑folio style · 
-            <a href="https://github.com/yourusername">GitHub</a> · 
-            <a href="https://scholar.google.com">Google Scholar</a> · 
-            last updated 2025
-        </div>
+      </div>
     </div>
 
-    <!-- TAB SWITCHING JAVASCRIPT -->
-    <script>
-        (function() {
-            const tabButtons = document.querySelectorAll('.tab-btn');
-            const panels = document.querySelectorAll('.tab-panel');
+    <!-- PUBLICATIONS -->
+    <div class="tab-panel" id="publications" role="tabpanel">
+      <div class="panel-heading">
+        <i class="fas fa-book-open"></i> Selected publications
+      </div>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-venue-row">
+            <span class="pub-venue">Communications Physics</span>
+            <span class="pub-year">2026</span>
+          </div>
+          <div class="pub-title">"Enhanced emission from boron-vacancy center in rhombohedral boron nitride"</div>
+          <div class="pub-authors">N. Estaji, <strong>I. A. Sarsari</strong>, G. Thiering, A. Gali</div>
+          <div class="pub-doi">DOI: 10.1038/s42005-026-02862-7</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-venue-row">
+            <span class="pub-venue">Phys. Rev. B</span>
+            <span class="pub-year">2025</span>
+          </div>
+          <div class="pub-title">"Spin-phonon relaxation of boron vacancy centers in two-dimensional boron nitride polytypes"</div>
+          <div class="pub-authors">N. Estaji, <strong>I. A. Sarsari</strong>, G. Thiering, A. Gali</div>
+          <div class="pub-doi">DOI: 10.1103/gqfq-5rb4</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-venue-row">
+            <span class="pub-venue">Phys. Rev. B</span>
+            <span class="pub-year">2025</span>
+          </div>
+          <div class="pub-title">"Boron isotope effects on Raman scattering in bulk BN, BP, and BAs: A density functional theory study"</div>
+          <div class="pub-authors">N. Ghafari Cherati, <strong>I. Abdolhosseini Sarsari</strong>, A. Hashemi, T. Ala-Nissila</div>
+          <div class="pub-doi">DOI: 10.1103/PhysRevB.111.205204</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-venue-row">
+            <span class="pub-venue">Phys. Rev. Materials</span>
+            <span class="pub-year">2024</span>
+          </div>
+          <div class="pub-title">"Vacancy-related color centers in two-dimensional silicon carbide monolayers"</div>
+          <div class="pub-authors">M. Mohseni, <strong>I. A. Sarsari</strong>, et al.</div>
+          <div class="pub-doi">DOI: 10.1103/PhysRevMaterials.8.056201</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-venue-row">
+            <span class="pub-venue">Phys. Rev. B</span>
+            <span class="pub-year">2020</span>
+          </div>
+          <div class="pub-title">"Theoretical study of quantum emitters in two-dimensional silicon carbide monolayers"</div>
+          <div class="pub-authors">Q. Hassanzada, <strong>I. A. Sarsari</strong>, A. Hashemi, A. Ghojavand, A. Gali, M. Abdi</div>
+          <div class="pub-doi">DOI: 10.1103/PhysRevB.102.134103</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-venue-row">
+            <span class="pub-venue">Phys. Rev. B</span>
+            <span class="pub-year">2013</span>
+          </div>
+          <div class="pub-title">"Many-body quasiparticle spectrum of Co-doped ZnO: A GW perspective"</div>
+          <div class="pub-authors"><strong>I. A. Sarsari</strong>, C. Pemmaraju, H. Salamati, S. Sanvito</div>
+          <div class="pub-doi">DOI: 10.1103/PhysRevB.87.245118</div>
+        </li>
+        <!-- More can be added as needed; keeping list concise for UI -->
+      </ul>
+      <p style="font-size:0.9rem; color:#6b5f53; margin-top:0.8rem;">
+        <i class="fas fa-info-circle"></i> Full list of 48+ publications available on 
+        <a href="#" style="color:#4a5e6b; text-decoration:underline;">Google Scholar</a>.
+      </p>
+    </div>
 
-            function activateTab(tabId) {
-                panels.forEach(panel => {
-                    panel.classList.remove('active');
-                });
-                tabButtons.forEach(btn => {
-                    btn.classList.remove('active');
-                });
+    <!-- TEACHING -->
+    <div class="tab-panel" id="teaching" role="tabpanel">
+      <div class="panel-heading">
+        <i class="fas fa-chalkboard"></i> Teaching & supervision
+      </div>
+      <div class="teaching-grid">
+        <div class="teaching-card">
+          <h3><i class="fas fa-book"></i> Undergraduate courses</h3>
+          <ul>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Physics 1:</span> Mechanics & Thermodynamics (7 times)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Physics 2:</span> Electricity & Magnetism (4 times)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Fundamental Physics 2:</span> E&M (6 times)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Solid State Physics 1 & 2</span></span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Nanophysics</span> (7 times)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Electronic Properties of Materials</span></span></li>
+          </ul>
+        </div>
+        <div class="teaching-card">
+          <h3><i class="fas fa-user-graduate"></i> Graduate courses</h3>
+          <ul>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Advanced Solid State Physics 1 & 2</span></span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Advanced Condensed Matter</span> (5 times)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Advanced Electronic Structure</span> (3 times)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><span class="course-code">Many-Body Physics</span> (2 times)</span></li>
+          </ul>
+        </div>
+        <div class="teaching-card" style="grid-column: span 2;">
+          <h3><i class="fas fa-users"></i> Student supervision (recent)</h3>
+          <ul style="columns: 2; column-gap: 1.5rem;">
+            <li><i class="fas fa-chevron-right"></i> <span><strong>2026:</strong> Fariba Shafiee (PhD), Ali Zenoddin (BSc)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><strong>2025:</strong> Hossein Karimi (PhD), Zahra Entezari (MSc), Amirreza Kazemi Javan (BSc)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><strong>2024:</strong> Arash Hasani (MSc), Asma Mansouri (MSc), Zahra Modaressnia (MSc)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><strong>2023:</strong> Parisa Beiranvand (PhD), Fatemeh Zamanian (MSc), Mohaddeseh Salimi (MSc)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><strong>2022:</strong> Nasrin Estaji (PhD), Ali Shahnazari (MSc)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><strong>2021:</strong> Razieh Maktobian (MSc)</span></li>
+            <li><i class="fas fa-chevron-right"></i> <span><strong>2020:</strong> Mohsen Sadeghpour (MSc), Mohammad Hadian (MSc), Farinaz Fanaee Parvar (MSc)</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
 
-                const targetPanel = document.getElementById('panel-' + tabId);
-                if (targetPanel) {
-                    targetPanel.classList.add('active');
-                }
+    <!-- AWARDS / GRANTS -->
+    <div class="tab-panel" id="awards" role="tabpanel">
+      <div class="panel-heading">
+        <i class="fas fa-award"></i> Research grants & honors
+      </div>
+      <div class="awards-grid">
+        <div class="award-item">
+          <div class="award-icon"><i class="fas fa-flask"></i></div>
+          <div class="award-text">
+            <h4>INSF 4039081 (Leader)</h4>
+            <p>Evaluating GeC/ReS₂ heterostructure for photocatalytic water splitting</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon"><i class="fas fa-atom"></i></div>
+          <div class="award-text">
+            <h4>INSF 4021945 (Leader)</h4>
+            <p>Coherent, indistinguishable photons via electron‑phonon dephasing control</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon"><i class="fas fa-magnet"></i></div>
+          <div class="award-text">
+            <h4>INSF 95843590 (Leader)</h4>
+            <p>Enhancement of low‑field magnetoresistance in LaBaMnO‑WO₃ composites</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon"><i class="fas fa-users"></i></div>
+          <div class="award-text">
+            <h4>INSF 4002648 (Colleague)</h4>
+            <p>Theoretical‑computational database for magnetic materials</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon"><i class="fas fa-chart-line"></i></div>
+          <div class="award-text">
+            <h4>INSF 4022579 (Colleague)</h4>
+            <p>Magnetic materials discovery via machine learning & evolutionary algorithms</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-icon"><i class="fas fa-star"></i></div>
+          <div class="award-text">
+            <h4>Reviewer for IOP & Springer</h4>
+            <p>2D Materials, Nanotechnology, J. Phys.: Condens. Matter, etc.</p>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top: 1.5rem; background: #faf6f0; border-radius: 16px; padding: 1rem 1.5rem; border: 1px solid #ece2d7;">
+        <p style="font-size:0.92rem; color:#5b4f43;">
+          <i class="fas fa-info-circle" style="color:#4a5e6b;"></i> 
+          <strong>Google Scholar metrics:</strong> h-index = 22, citations = 1995, i10-index = 37.
+        </p>
+      </div>
+    </div>
 
-                const activeButton = Array.from(tabButtons).find(btn => btn.dataset.tab === tabId);
-                if (activeButton) {
-                    activeButton.classList.add('active');
-                }
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <span>© 2025 Ismaeil Abdolhosseini Sarsari · Last updated from CV</span>
+      <span>
+        <a href="#"><i class="fas fa-file-pdf"></i> Full CV</a> &nbsp;·&nbsp;
+        <a href="#"><i class="fas fa-graduation-cap"></i> Google Scholar</a> &nbsp;·&nbsp;
+        <a href="#"><i class="fas fa-university"></i> IUT profile</a>
+      </span>
+    </footer>
+  </div>
 
-                history.replaceState(null, null, '#' + tabId);
-            }
+  <!-- ========== TABS SCRIPT ========== -->
+  <script>
+    (function() {
+      const tabButtons = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
 
-            tabButtons.forEach(btn => {
-                btn.addEventListener('click', function() {
-                    const tabId = this.dataset.tab;
-                    activateTab(tabId);
-                });
-            });
+      function switchTab(tabId) {
+        // update panels
+        tabPanels.forEach(panel => {
+          panel.classList.remove('active');
+        });
+        const targetPanel = document.getElementById(tabId);
+        if (targetPanel) targetPanel.classList.add('active');
 
-            const hash = window.location.hash.substring(1);
-            const validTabs = ['research', 'news', 'publications', 'experience', 'teaching', 'students', 'skills', 'network'];
-            if (hash && validTabs.includes(hash)) {
-                activateTab(hash);
-            } else {
-                activateTab('research');
-            }
+        // update button states
+        tabButtons.forEach(btn => {
+          btn.classList.remove('active');
+          btn.setAttribute('aria-selected', 'false');
+        });
+        const activeBtn = Array.from(tabButtons).find(btn => btn.dataset.tab === tabId);
+        if (activeBtn) {
+          activeBtn.classList.add('active');
+          activeBtn.setAttribute('aria-selected', 'true');
+        }
+      }
 
-            window.addEventListener('hashchange', function() {
-                const newHash = window.location.hash.substring(1);
-                if (newHash && validTabs.includes(newHash)) {
-                    activateTab(newHash);
-                }
-            });
-        })();
-    </script>
+      // attach click listeners
+      tabButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const tabId = btn.dataset.tab;
+          if (tabId) switchTab(tabId);
+        });
+      });
+
+      // optional: keyboard support for tabs (enter/space)
+      tabButtons.forEach(btn => {
+        btn.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            const tabId = btn.dataset.tab;
+            if (tabId) switchTab(tabId);
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
