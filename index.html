@@ -6,7 +6,7 @@
   <title>Ismaeil Abdolhosseini Sarsari, Ph.D. · Professor of Physics</title>
   <!-- Font Awesome 6 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <!-- Google Fonts: Fraunces + DM Sans (same as previous tabbed version) -->
+  <!-- Google Fonts: Fraunces + DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
@@ -19,8 +19,8 @@
 
     body {
       font-family: 'DM Sans', sans-serif;
-      background: #f4f0ea;
-      color: #22201c;
+      background: #e8eef5;              /* soft blue-gray background */
+      color: #1a2633;                   /* deep blue-tinted text */
       line-height: 1.6;
       display: flex;
       justify-content: center;
@@ -30,11 +30,11 @@
     .container {
       max-width: 1000px;
       width: 100%;
-      background: #fffdf9;
+      background: #fdfefe;              /* near-white card */
       border-radius: 32px;
       padding: 2.5rem 2.8rem;
-      box-shadow: 0 20px 45px -15px rgba(50, 35, 20, 0.12);
-      border: 1px solid #e7dfd5;
+      box-shadow: 0 20px 45px -15px rgba(15, 35, 60, 0.15);
+      border: 1px solid #cfdce8;
     }
 
     /* ========== HEADER ========== */
@@ -44,23 +44,23 @@
       gap: 2rem;
       flex-wrap: wrap;
       padding-bottom: 1.8rem;
-      border-bottom: 2px solid #ece4d9;
+      border-bottom: 2px solid #d6e2ed;
     }
 
     .avatar {
       width: 130px;
       height: 130px;
       border-radius: 46% 54% 50% 50% / 50% 46% 54% 50%;
-      background: linear-gradient(140deg, #4a5e6b, #2d3b44);
+      background: linear-gradient(140deg, #1e3a5f, #0f2338);   /* dark blue gradient */
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #e8edf0;
+      color: #d6e9f5;
       font-size: 3.8rem;
       flex-shrink: 0;
-      box-shadow: 0 12px 25px -8px rgba(30, 40, 50, 0.3);
-      border: 3px solid #fffdf9;
-      outline: 2px solid #c9d3da;
+      box-shadow: 0 12px 25px -8px rgba(15, 35, 60, 0.4);
+      border: 3px solid #fdfefe;
+      outline: 2px solid #a8c4d8;
       overflow: hidden;
     }
 
@@ -81,7 +81,7 @@
       font-weight: 600;
       font-size: 2.3rem;
       letter-spacing: -0.02em;
-      color: #2e2a24;
+      color: #0f2338;                   /* dark navy */
       margin-bottom: 0.2rem;
       line-height: 1.15;
     }
@@ -89,7 +89,7 @@
     .header-text .title {
       font-size: 1.05rem;
       font-weight: 500;
-      color: #6b5f53;
+      color: #4a6b8a;                   /* muted blue */
       margin-bottom: 0.7rem;
     }
 
@@ -102,7 +102,7 @@
     }
 
     .contact-row a {
-      color: #4a3f35;
+      color: #1e3a5f;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
@@ -113,12 +113,12 @@
     }
 
     .contact-row a:hover {
-      color: #1f1a16;
-      border-bottom-color: #b0a090;
+      color: #0a1a2a;
+      border-bottom-color: #6ea887;      /* green underline on hover */
     }
 
     .contact-row i {
-      color: #9b8d7d;
+      color: #4a8a6a;                   /* green icon accents */
       width: 1.1rem;
       text-align: center;
     }
@@ -129,7 +129,7 @@
       flex-wrap: wrap;
       gap: 0.5rem;
       margin: 2rem 0 2rem;
-      border-bottom: 1px solid #e7dfd5;
+      border-bottom: 1px solid #d6e2ed;
       padding-bottom: 0.2rem;
     }
 
@@ -140,7 +140,7 @@
       font-family: 'DM Sans', sans-serif;
       font-size: 0.95rem;
       font-weight: 600;
-      color: #8a7d6e;
+      color: #7a97b3;
       cursor: pointer;
       border-radius: 40px 40px 0 0;
       transition: color 0.15s, background 0.15s;
@@ -153,24 +153,24 @@
 
     .tab-btn i {
       font-size: 1rem;
-      color: #a89b8c;
+      color: #9ab8d0;
       transition: color 0.15s;
     }
 
     .tab-btn:hover {
-      color: #4a3f35;
-      background: #f8f3ec;
+      color: #1e3a5f;
+      background: #eef4f9;
     }
 
     .tab-btn.active {
-      color: #2e2a24;
-      background: #f8f3ec;
-      box-shadow: inset 0 -3px 0 #4a5e6b;
+      color: #0f2338;
+      background: #eef4f9;
+      box-shadow: inset 0 -3px 0 #2b6b4a;   /* green underline */
       border-radius: 12px 12px 0 0;
     }
 
     .tab-btn.active i {
-      color: #4a5e6b;
+      color: #2b6b4a;
     }
 
     /* ========== TAB PANELS ========== */
@@ -188,12 +188,11 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* section heading inside panels */
     .panel-heading {
       font-family: 'Fraunces', serif;
       font-weight: 600;
       font-size: 1.5rem;
-      color: #2e2a24;
+      color: #0f2338;
       margin-bottom: 1.4rem;
       display: flex;
       align-items: center;
@@ -201,11 +200,11 @@
     }
 
     .panel-heading i {
-      color: #4a5e6b;
+      color: #2b6b4a;                   /* green icon */
       font-size: 1.3rem;
     }
 
-    /* ========== RESEARCH PANEL ========== */
+    /* ========== RESEARCH CARDS ========== */
     .research-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -213,22 +212,22 @@
     }
 
     .research-card {
-      background: #faf6f0;
+      background: #f4f9fc;
       border-radius: 20px;
       padding: 1.6rem 1.7rem;
-      border: 1px solid #ece2d7;
+      border: 1px solid #d6e2ed;
       transition: box-shadow 0.2s, border-color 0.2s;
     }
 
     .research-card:hover {
-      border-color: #d9cbbd;
-      box-shadow: 0 10px 20px -12px rgba(80, 60, 40, 0.15);
+      border-color: #a8c4d8;
+      box-shadow: 0 10px 20px -12px rgba(20, 60, 100, 0.2);
     }
 
     .research-card h3 {
       font-size: 1.15rem;
       font-weight: 600;
-      color: #3b3228;
+      color: #1e3a5f;
       margin-bottom: 0.6rem;
       display: flex;
       align-items: center;
@@ -236,13 +235,13 @@
     }
 
     .research-card h3 i {
-      color: #4a5e6b;
+      color: #2b6b4a;
       font-size: 1.1rem;
     }
 
     .research-card p {
       font-size: 0.94rem;
-      color: #5b4f43;
+      color: #33475b;
       margin-bottom: 0.8rem;
     }
 
@@ -253,16 +252,16 @@
     }
 
     .tag {
-      background: #efe7de;
-      color: #5b4f43;
+      background: #e3f0e8;               /* pale green */
+      color: #2b6b4a;
       font-size: 0.78rem;
       padding: 0.22rem 0.8rem;
       border-radius: 30px;
       font-weight: 500;
-      border: 1px solid #e0d4c8;
+      border: 1px solid #c0dcc8;
     }
 
-    /* ========== PUBLICATIONS PANEL ========== */
+    /* ========== PUBLICATIONS ========== */
     .pub-list {
       list-style: none;
     }
@@ -271,14 +270,14 @@
       padding: 1.1rem 1.3rem;
       margin-bottom: 1rem;
       border-radius: 16px;
-      background: #faf6f0;
-      border-left: 4px solid #d9cbbd;
+      background: #f4f9fc;
+      border-left: 4px solid #c0dcc8;     /* pale green accent */
       transition: border-color 0.2s, background 0.2s;
     }
 
     .pub-item:hover {
-      border-left-color: #4a5e6b;
-      background: #f8f2ea;
+      border-left-color: #2b6b4a;          /* green on hover */
+      background: #eff7f2;
     }
 
     .pub-venue-row {
@@ -295,46 +294,46 @@
       font-weight: 600;
       letter-spacing: 0.3px;
       text-transform: uppercase;
-      color: #6b5f53;
-      background: #efe7de;
+      color: #1e3a5f;
+      background: #e3ecf5;
       padding: 0.2rem 0.8rem;
       border-radius: 30px;
     }
 
     .pub-year {
       font-size: 0.82rem;
-      color: #9b8d7d;
+      color: #7a97b3;
       font-weight: 500;
     }
 
     .pub-title {
       font-weight: 600;
       font-size: 1.05rem;
-      color: #2e2a24;
+      color: #0f2338;
       margin-bottom: 0.2rem;
       line-height: 1.4;
     }
 
     .pub-authors {
       font-size: 0.9rem;
-      color: #7a6e60;
+      color: #4a6b8a;
       font-style: italic;
     }
 
     .pub-authors strong {
       font-style: normal;
       font-weight: 600;
-      color: #4a3f35;
+      color: #1e3a5f;
     }
 
     .pub-doi {
       font-size: 0.8rem;
-      color: #8a7d6e;
+      color: #4a8a6a;
       margin-top: 0.25rem;
       word-break: break-all;
     }
 
-    /* ========== TEACHING PANEL ========== */
+    /* ========== TEACHING ========== */
     .teaching-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -342,16 +341,16 @@
     }
 
     .teaching-card {
-      background: #faf6f0;
+      background: #f4f9fc;
       border-radius: 20px;
       padding: 1.5rem 1.7rem;
-      border: 1px solid #ece2d7;
+      border: 1px solid #d6e2ed;
     }
 
     .teaching-card h3 {
       font-size: 1.1rem;
       font-weight: 600;
-      color: #3b3228;
+      color: #1e3a5f;
       margin-bottom: 0.9rem;
       display: flex;
       align-items: center;
@@ -359,7 +358,7 @@
     }
 
     .teaching-card h3 i {
-      color: #4a5e6b;
+      color: #2b6b4a;
       font-size: 1rem;
     }
 
@@ -369,7 +368,7 @@
 
     .teaching-card ul li {
       font-size: 0.93rem;
-      color: #5b4f43;
+      color: #33475b;
       margin-bottom: 0.7rem;
       display: flex;
       gap: 0.7rem;
@@ -378,7 +377,7 @@
     }
 
     .teaching-card ul li i {
-      color: #a89b8c;
+      color: #9ab8d0;
       font-size: 0.7rem;
       margin-top: 0.35rem;
       flex-shrink: 0;
@@ -386,7 +385,7 @@
 
     .course-code {
       font-weight: 600;
-      color: #4a3f35;
+      color: #1e3a5f;
     }
 
     /* ========== AWARDS / GRANTS ========== */
@@ -400,21 +399,21 @@
       display: flex;
       gap: 1rem;
       padding: 1rem 1.1rem;
-      background: #faf6f0;
+      background: #f4f9fc;
       border-radius: 16px;
-      border: 1px solid #ece2d7;
+      border: 1px solid #d6e2ed;
       align-items: flex-start;
     }
 
     .award-icon {
       width: 42px;
       height: 42px;
-      background: #efe7de;
+      background: #e3f0e8;               /* pale green */
       border-radius: 12px;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #6b5f53;
+      color: #2b6b4a;
       font-size: 1.2rem;
       flex-shrink: 0;
     }
@@ -422,37 +421,58 @@
     .award-text h4 {
       font-size: 0.98rem;
       font-weight: 600;
-      color: #2e2a24;
+      color: #0f2338;
       margin-bottom: 0.15rem;
     }
 
     .award-text p {
       font-size: 0.86rem;
-      color: #7a6e60;
+      color: #4a6b8a;
+    }
+
+    /* ========== CV BUTTON (header) ========== */
+    .cv-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.9rem;
+      padding: 0.55rem 1.2rem;
+      background: #2b6b4a;               /* green button */
+      color: #fdfefe;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: background 0.15s;
+    }
+
+    .cv-button:hover {
+      background: #1e4d35;               /* darker green */
+      color: #ffffff;
     }
 
     /* ========== FOOTER ========== */
     .footer {
       margin-top: 2.8rem;
       padding-top: 1.3rem;
-      border-top: 1px solid #ece4d9;
+      border-top: 1px solid #d6e2ed;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 1rem;
       font-size: 0.85rem;
-      color: #9b8d7d;
+      color: #7a97b3;
     }
 
     .footer a {
-      color: #6b5f53;
+      color: #1e3a5f;
       text-decoration: none;
       font-weight: 500;
     }
 
     .footer a:hover {
-      color: #4a3f35;
+      color: #2b6b4a;
       text-decoration: underline;
     }
 
@@ -521,8 +541,8 @@
   <div class="container">
     <!-- ========== HEADER ========== -->
     <header class="header">
-      <div class="avatar">
-  <img src="assets/photo.png" alt="Ismaeil Abdolhosseini Sarsari">
+     <div class="avatar">
+  <img src="assets/photo.jpg" alt="Ismaeil Abdolhosseini Sarsari">
 </div>
       <div class="header-text">
         <h1>Ismaeil Abdolhosseini Sarsari, Ph.D.</h1>
@@ -535,6 +555,9 @@
           <a href="#"><i class="fas fa-globe"></i> people.iut.ac.ir/en/abdolhosseini</a>
           <a href="#"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
         </div>
+        <a href="assets/Curriculum_Vitae-IAS.pdf" target="_blank" rel="noopener" class="cv-button">
+          <i class="fas fa-download"></i> Download CV
+        </a>
       </div>
     </header>
 
@@ -551,6 +574,9 @@
       </button>
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="awards">
         <i class="fas fa-trophy"></i> Grants & Awards
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="cv">
+        <i class="fas fa-file-pdf"></i> CV
       </button>
     </nav>
 
@@ -661,11 +687,10 @@
           <div class="pub-authors"><strong>I. A. Sarsari</strong>, C. Pemmaraju, H. Salamati, S. Sanvito</div>
           <div class="pub-doi">DOI: 10.1103/PhysRevB.87.245118</div>
         </li>
-        <!-- More can be added as needed; keeping list concise for UI -->
       </ul>
-      <p style="font-size:0.9rem; color:#6b5f53; margin-top:0.8rem;">
+      <p style="font-size:0.9rem; color:#4a6b8a; margin-top:0.8rem;">
         <i class="fas fa-info-circle"></i> Full list of 48+ publications available on 
-        <a href="#" style="color:#4a5e6b; text-decoration:underline;">Google Scholar</a>.
+        <a href="#" style="color:#2b6b4a; text-decoration:underline;">Google Scholar</a>.
       </p>
     </div>
 
@@ -759,12 +784,29 @@
           </div>
         </div>
       </div>
-      <div style="margin-top: 1.5rem; background: #faf6f0; border-radius: 16px; padding: 1rem 1.5rem; border: 1px solid #ece2d7;">
-        <p style="font-size:0.92rem; color:#5b4f43;">
-          <i class="fas fa-info-circle" style="color:#4a5e6b;"></i> 
+      <div style="margin-top: 1.5rem; background: #f4f9fc; border-radius: 16px; padding: 1rem 1.5rem; border: 1px solid #d6e2ed;">
+        <p style="font-size:0.92rem; color:#33475b;">
+          <i class="fas fa-info-circle" style="color:#2b6b4a;"></i> 
           <strong>Google Scholar metrics:</strong> h-index = 22, citations = 1995, i10-index = 37.
         </p>
       </div>
+    </div>
+
+    <!-- CV TAB -->
+    <div class="tab-panel" id="cv" role="tabpanel">
+      <div class="panel-heading">
+        <i class="fas fa-file-pdf"></i> Curriculum Vitae
+      </div>
+      <iframe
+        src="assets/Curriculum_Vitae-IAS.pdf"
+        title="Curriculum Vitae of Ismaeil Abdolhosseini Sarsari"
+        style="width:100%; height:800px; border:1px solid #d6e2ed; border-radius:16px;">
+      </iframe>
+      <p style="margin-top:1rem; font-size:0.9rem; color:#4a6b8a;">
+        <a href="assets/Curriculum_Vitae-IAS.pdf" target="_blank" rel="noopener" style="color:#2b6b4a;">
+          <i class="fas fa-external-link-alt"></i> Open CV in a new tab
+        </a>
+      </p>
     </div>
 
     <!-- ========== FOOTER ========== -->
@@ -785,14 +827,10 @@
       const tabPanels = document.querySelectorAll('.tab-panel');
 
       function switchTab(tabId) {
-        // update panels
-        tabPanels.forEach(panel => {
-          panel.classList.remove('active');
-        });
+        tabPanels.forEach(panel => panel.classList.remove('active'));
         const targetPanel = document.getElementById(tabId);
         if (targetPanel) targetPanel.classList.add('active');
 
-        // update button states
         tabButtons.forEach(btn => {
           btn.classList.remove('active');
           btn.setAttribute('aria-selected', 'false');
@@ -804,16 +842,11 @@
         }
       }
 
-      // attach click listeners
       tabButtons.forEach(btn => {
-        btn.addEventListener('click', (e) => {
+        btn.addEventListener('click', () => {
           const tabId = btn.dataset.tab;
           if (tabId) switchTab(tabId);
         });
-      });
-
-      // optional: keyboard support for tabs (enter/space)
-      tabButtons.forEach(btn => {
         btn.addEventListener('keydown', (e) => {
           if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
